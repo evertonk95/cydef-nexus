@@ -16,6 +16,10 @@ type Loader = () => Promise<BlogPost>;
  */
 const loaders: Record<string, Loader> = {
   // --- PT ---
+  "pt:openssh-computadores-quanticos-descriptografia-trafico-ssh": () =>
+    import("./posts.openssh-computadores-quanticos-descriptografia-trafico-ssh").then(
+      (m) => m.opensshComputadoresQuanticosPost,
+    ),
   "pt:windows-atualizacao-novembro-ntlm-falhas-autenticacao-cve-2026-118737": () =>
     import("./posts.windows-atualizacao-novembro-ntlm-falhas-autenticacao-cve-2026-118737").then(
       (m) => m.windowsAtualizacaoNovembroNtlmPost,
@@ -81,6 +85,10 @@ const loaders: Record<string, Loader> = {
     import("./posts.noisytcp-linux").then((m) => m.noisytcpLinuxPost),
 
   // --- EN ---
+  "en:openssh-computadores-quanticos-descriptografia-trafico-ssh": () =>
+    import("./posts.openssh-computadores-quanticos-descriptografia-trafico-ssh.en").then(
+      (m) => m.opensshComputadoresQuanticosPostEn,
+    ),
   "en:windows-atualizacao-novembro-ntlm-falhas-autenticacao-cve-2026-118737": () =>
     import("./posts.windows-atualizacao-novembro-ntlm-falhas-autenticacao-cve-2026-118737.en").then(
       (m) => m.windowsAtualizacaoNovembroNtlmPostEn,
@@ -149,6 +157,10 @@ const loaders: Record<string, Loader> = {
     ),
 
   // --- ES ---
+  "es:openssh-computadores-quanticos-descriptografia-trafico-ssh": () =>
+    import("./posts.openssh-computadores-quanticos-descriptografia-trafico-ssh.es").then(
+      (m) => m.opensshComputadoresQuanticosPostEs,
+    ),
   "es:windows-atualizacao-novembro-ntlm-falhas-autenticacao-cve-2026-118737": () =>
     import("./posts.windows-atualizacao-novembro-ntlm-falhas-autenticacao-cve-2026-118737.es").then(
       (m) => m.windowsAtualizacaoNovembroNtlmPostEs,

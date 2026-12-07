@@ -6,6 +6,17 @@ import type { BlogPostMeta } from "./posts";
 
 export const blogPostsEnMeta: BlogPostMeta[] = [
   {
+    "slug": "openssh-computadores-quanticos-descriptografia-trafico-ssh",
+    "title": "OpenSSH warns hackers could decrypt today's SSH traffic using future quantum computers",
+    "category": "Threat Intelligence",
+    "excerpt": "Starting with OpenSSH 10.1, released in October 2025, the client displays a warning by default whenever a connection negotiates a key exchange method that was not designed to resist quantum attacks. The warning does not mean the connection was intercepted or that current quantum computers can decrypt it: it signals the risk of 'store now, decrypt later', should a future quantum computer recover the shared secret from a recording of the traffic.",
+    "date": "December 7, 2026",
+    "dateISO": "2026-12-07",
+    "readTime": "6 min read",
+    "image": "/assets/blog/openssh-computadores-quanticos-descriptografia-trafico-ssh-thumb.webp",
+    "author": "CyDef Team"
+  },
+  {
     "slug": "windows-atualizacao-novembro-ntlm-falhas-autenticacao-cve-2026-118737",
     "title": "Windows: November 2026 update may cause NTLM authentication failures in third-party apps and devices",
     "category": "Threat Intelligence",
@@ -328,6 +339,17 @@ export const blogPostsEnMeta: BlogPostMeta[] = [
 
 export const blogPostsPtMeta: BlogPostMeta[] = [
   {
+    "slug": "openssh-computadores-quanticos-descriptografia-trafico-ssh",
+    "title": "OpenSSH alerta que hackers podem descriptografar o tráfego SSH atual usando futuros computadores quânticos",
+    "category": "Inteligência de Ameaças",
+    "excerpt": "A partir do OpenSSH 10.1, lançado em outubro de 2025, o cliente passou a exibir um aviso por padrão sempre que uma conexão negocia um método de troca de chaves que não foi projetado para resistir a ataques quânticos. O aviso não indica que a conexão foi interceptada nem que computadores quânticos atuais conseguem descriptografá-la: ele sinaliza o risco de 'guardar agora, descriptografar depois', caso um computador quântico futuro consiga recuperar o segredo compartilhado a partir de uma gravação do tráfego.",
+    "date": "7 de Dezembro, 2026",
+    "dateISO": "2026-12-07",
+    "readTime": "6 min",
+    "image": "/assets/blog/openssh-computadores-quanticos-descriptografia-trafico-ssh-thumb.webp",
+    "author": "Equipe CyDef"
+  },
+  {
     "slug": "windows-atualizacao-novembro-ntlm-falhas-autenticacao-cve-2026-118737",
     "title": "Windows: atualização de novembro de 2026 pode causar falhas de autenticação NTLM em aplicativos e dispositivos de terceiros",
     "category": "Inteligência de Ameaças",
@@ -649,6 +671,17 @@ export const blogPostsPtMeta: BlogPostMeta[] = [
 ];
 
 export const blogPostsEsMeta: BlogPostMeta[] = [
+  {
+    "slug": "openssh-computadores-quanticos-descriptografia-trafico-ssh",
+    "title": "OpenSSH advierte que hackers podrían descifrar el tráfico SSH actual usando futuros ordenadores cuánticos",
+    "category": "Inteligencia de Amenazas",
+    "excerpt": "A partir de OpenSSH 10.1, publicado en octubre de 2025, el cliente muestra un aviso por defecto siempre que una conexión negocia un método de intercambio de claves que no fue diseñado para resistir ataques cuánticos. El aviso no indica que la conexión fue interceptada ni que los ordenadores cuánticos actuales puedan descifrarla: señala el riesgo de 'guardar ahora, descifrar después', en caso de que un futuro ordenador cuántico recupere el secreto compartido a partir de una grabación del tráfico.",
+    "date": "7 de diciembre de 2026",
+    "dateISO": "2026-12-07",
+    "readTime": "6 min de lectura",
+    "image": "/assets/blog/openssh-computadores-quanticos-descriptografia-trafico-ssh-thumb.webp",
+    "author": "Equipo CyDef"
+  },
   {
     "slug": "windows-atualizacao-novembro-ntlm-falhas-autenticacao-cve-2026-118737",
     "title": "Windows: la actualización de noviembre de 2026 puede causar fallos de autenticación NTLM en aplicaciones y dispositivos de terceros",
