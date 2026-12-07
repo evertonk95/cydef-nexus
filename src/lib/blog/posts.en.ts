@@ -1,5 +1,6 @@
 ﻿// CyDef Blog — English editorial translation (source: PT canonical, 2026-09-03). Human review via PR.
 import type { BlogPost } from "./posts";
+import { opensshComputadoresQuanticosPostEn } from "./posts.openssh-computadores-quanticos-descriptografia-trafico-ssh.en";
 import { stingybasiliskSmbPipesPostEn } from "./posts.stingybasilisk-smb-pipes-nomeados-espionagem.en";
 import { firefox160CorrecoesSegurancaPostEn } from "./posts.firefox-160-correcoes-seguranca.en";
 import { chrome158CorrecoesSegurancaPostEn } from "./posts.chrome-158-correcoes-seguranca.en";
@@ -23,6 +24,7 @@ import { whatsappAndroid3FalhasPostEn } from "./posts.whatsapp-android-3-falhas-
 import { windowsAtualizacaoNovembroNtlmPostEn } from "./posts.windows-atualizacao-novembro-ntlm-falhas-autenticacao-cve-2026-118737.en";
 
 export const blogPostsEn: BlogPost[] = [
+  opensshComputadoresQuanticosPostEn,
   windowsAtualizacaoNovembroNtlmPostEn,
   whatsappAndroid3FalhasPostEn,
   wordpress715CorrecoesSegurancaPostEn,
