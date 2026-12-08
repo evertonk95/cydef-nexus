@@ -6,6 +6,17 @@ import type { BlogPostMeta } from "./posts";
 
 export const blogPostsEnMeta: BlogPostMeta[] = [
   {
+    "slug": "exchange-server-cve-2026-145693-spoofing-owa",
+    "title": "Exchange Server: spoofing CVE-2026-145693 is actively exploited and runs scripts inside webmail sessions",
+    "category": "Threat Intelligence",
+    "excerpt": "On December 6, 2026, Microsoft confirmed active exploitation of a spoofing flaw in Outlook on the web, rated 9.3 in the MSRC. A specially crafted email can run JavaScript in the victim's webmail session on on-premises Exchange Server, which allows reading or sending messages without the user's knowledge. Exchange Online is not affected, and no security update had been released as of the sources.",
+    "date": "December 8, 2026",
+    "dateISO": "2026-12-08",
+    "readTime": "7 min",
+    "image": "/assets/blog/exchange-server-cve-2026-145693-spoofing-owa-capa.webp",
+    "author": "CyDef Team"
+  },
+  {
     "slug": "windows-atualizacao-novembro-ntlm-falhas-autenticacao-cve-2026-118737",
     "title": "Windows: November 2026 update may cause NTLM authentication failures in third-party apps and devices",
     "category": "Threat Intelligence",
@@ -328,6 +339,17 @@ export const blogPostsEnMeta: BlogPostMeta[] = [
 
 export const blogPostsPtMeta: BlogPostMeta[] = [
   {
+    "slug": "exchange-server-cve-2026-145693-spoofing-owa",
+    "title": "Exchange Server: spoofing CVE-2026-145693 é explorado ativamente e executa scripts em sessões de webmail",
+    "category": "Inteligência de Ameaças",
+    "excerpt": "A Microsoft confirmou em 6 de dezembro de 2026 a exploração ativa de uma falha de spoofing no Outlook na web, classificada como 9,3 no MSRC. Um e-mail especialmente criado pode executar JavaScript na sessão de webmail da vítima em Exchange Server local, o que permite ler ou enviar mensagens sem o conhecimento do usuário. Exchange Online não é afetado, e não havia atualização de segurança publicada até a data das fontes.",
+    "date": "8 de Dezembro, 2026",
+    "dateISO": "2026-12-08",
+    "readTime": "7 min",
+    "image": "/assets/blog/exchange-server-cve-2026-145693-spoofing-owa-capa.webp",
+    "author": "Equipe CyDef"
+  },
+  {
     "slug": "windows-atualizacao-novembro-ntlm-falhas-autenticacao-cve-2026-118737",
     "title": "Windows: atualização de novembro de 2026 pode causar falhas de autenticação NTLM em aplicativos e dispositivos de terceiros",
     "category": "Inteligência de Ameaças",
@@ -649,6 +671,17 @@ export const blogPostsPtMeta: BlogPostMeta[] = [
 ];
 
 export const blogPostsEsMeta: BlogPostMeta[] = [
+  {
+    "slug": "exchange-server-cve-2026-145693-spoofing-owa",
+    "title": "Exchange Server: el spoofing CVE-2026-145693 se explota activamente y ejecuta scripts en sesiones de webmail",
+    "category": "Inteligencia de Amenazas",
+    "excerpt": "El 6 de diciembre de 2026, Microsoft confirmó la explotación activa de una falla de spoofing en Outlook en la web, calificada con 9,3 en el MSRC. Un correo especialmente creado puede ejecutar JavaScript en la sesión de webmail de la víctima en Exchange Server local, lo que permite leer o enviar mensajes sin conocimiento del usuario. Exchange Online no está afectado y no había actualización de seguridad publicada en la fecha de las fuentes.",
+    "date": "8 de Diciembre, 2026",
+    "dateISO": "2026-12-08",
+    "readTime": "7 min",
+    "image": "/assets/blog/exchange-server-cve-2026-145693-spoofing-owa-capa.webp",
+    "author": "Equipo CyDef"
+  },
   {
     "slug": "windows-atualizacao-novembro-ntlm-falhas-autenticacao-cve-2026-118737",
     "title": "Windows: la actualización de noviembre de 2026 puede causar fallos de autenticación NTLM en aplicaciones y dispositivos de terceros",

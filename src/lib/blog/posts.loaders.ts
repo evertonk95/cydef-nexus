@@ -16,6 +16,10 @@ type Loader = () => Promise<BlogPost>;
  */
 const loaders: Record<string, Loader> = {
   // --- PT ---
+  "pt:exchange-server-cve-2026-145693-spoofing-owa": () =>
+    import("./posts.exchange-server-cve-2026-145693-spoofing-owa").then(
+      (m) => m.exchangeServerCve2026145693Post,
+    ),
   "pt:windows-atualizacao-novembro-ntlm-falhas-autenticacao-cve-2026-118737": () =>
     import("./posts.windows-atualizacao-novembro-ntlm-falhas-autenticacao-cve-2026-118737").then(
       (m) => m.windowsAtualizacaoNovembroNtlmPost,
@@ -81,6 +85,10 @@ const loaders: Record<string, Loader> = {
     import("./posts.noisytcp-linux").then((m) => m.noisytcpLinuxPost),
 
   // --- EN ---
+  "en:exchange-server-cve-2026-145693-spoofing-owa": () =>
+    import("./posts.exchange-server-cve-2026-145693-spoofing-owa.en").then(
+      (m) => m.exchangeServerCve2026145693PostEn,
+    ),
   "en:windows-atualizacao-novembro-ntlm-falhas-autenticacao-cve-2026-118737": () =>
     import("./posts.windows-atualizacao-novembro-ntlm-falhas-autenticacao-cve-2026-118737.en").then(
       (m) => m.windowsAtualizacaoNovembroNtlmPostEn,
@@ -149,6 +157,10 @@ const loaders: Record<string, Loader> = {
     ),
 
   // --- ES ---
+  "es:exchange-server-cve-2026-145693-spoofing-owa": () =>
+    import("./posts.exchange-server-cve-2026-145693-spoofing-owa.es").then(
+      (m) => m.exchangeServerCve2026145693PostEs,
+    ),
   "es:windows-atualizacao-novembro-ntlm-falhas-autenticacao-cve-2026-118737": () =>
     import("./posts.windows-atualizacao-novembro-ntlm-falhas-autenticacao-cve-2026-118737.es").then(
       (m) => m.windowsAtualizacaoNovembroNtlmPostEs,
