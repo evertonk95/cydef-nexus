@@ -21,8 +21,10 @@ import { apacheHttp2RcePostEs } from "./posts.apache-http2-rce.es";
 import { noisytcpLinuxPostEs } from "./posts.noisytcp-linux.es";
 import { whatsappAndroid3FalhasPostEs } from "./posts.whatsapp-android-3-falhas-exposicao-ip-exclusao-arquivos.es";
 import { windowsAtualizacaoNovembroNtlmPostEs } from "./posts.windows-atualizacao-novembro-ntlm-falhas-autenticacao-cve-2026-118737.es";
+import { kubioExtendthemesContasAdminPostEs } from "./posts.kubio-extendthemes-contas-admin-ocultas-wordpress.es";
 
 export const blogPostsEs: BlogPost[] = [
+  kubioExtendthemesContasAdminPostEs,
   windowsAtualizacaoNovembroNtlmPostEs,
   whatsappAndroid3FalhasPostEs,
   wordpress715CorrecoesSegurancaPostEs,
