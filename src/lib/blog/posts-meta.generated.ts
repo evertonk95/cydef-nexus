@@ -6,6 +6,17 @@ import type { BlogPostMeta } from "./posts";
 
 export const blogPostsEnMeta: BlogPostMeta[] = [
   {
+    "slug": "kubio-extendthemes-contas-admin-ocultas-wordpress",
+    "title": "Kubio and ExtendThemes: compromised notification feeds create hidden administrator accounts on WordPress sites",
+    "category": "Threat Intelligence",
+    "excerpt": "On December 6, 2026, researchers confirmed a compromise on a site running Kubio AI Page Builder 2.9.5. The flaw was not in the plugin code: the remote notification feed was tampered with to run JavaScript in the WordPress dashboard and, from an administrator session, create unauthorized administrator accounts, one of them hidden from listings.",
+    "date": "December 8, 2026",
+    "dateISO": "2026-12-08",
+    "readTime": "9 min read",
+    "image": "/assets/blog/kubio-extendthemes-contas-admin-ocultas-wordpress-thumb.webp",
+    "author": "CyDef Team"
+  },
+  {
     "slug": "windows-atualizacao-novembro-ntlm-falhas-autenticacao-cve-2026-118737",
     "title": "Windows: November 2026 update may cause NTLM authentication failures in third-party apps and devices",
     "category": "Threat Intelligence",
@@ -328,6 +339,17 @@ export const blogPostsEnMeta: BlogPostMeta[] = [
 
 export const blogPostsPtMeta: BlogPostMeta[] = [
   {
+    "slug": "kubio-extendthemes-contas-admin-ocultas-wordpress",
+    "title": "Kubio e ExtendThemes: feeds de notificação comprometidos criam contas de administrador ocultas em sites WordPress",
+    "category": "Inteligência de Ameaças",
+    "excerpt": "Em 6 de dezembro de 2026, pesquisadores confirmaram um comprometimento em um site com o Kubio AI Page Builder 2.9.5. A falha não estava no código do plugin: o feed remoto de notificações foi adulterado para executar JavaScript no painel do WordPress e, a partir da sessão de um administrador, criar contas administrativas não autorizadas, uma delas oculta das listagens.",
+    "date": "8 de Dezembro, 2026",
+    "dateISO": "2026-12-08",
+    "readTime": "9 min",
+    "image": "/assets/blog/kubio-extendthemes-contas-admin-ocultas-wordpress-thumb.webp",
+    "author": "Equipe CyDef"
+  },
+  {
     "slug": "windows-atualizacao-novembro-ntlm-falhas-autenticacao-cve-2026-118737",
     "title": "Windows: atualização de novembro de 2026 pode causar falhas de autenticação NTLM em aplicativos e dispositivos de terceiros",
     "category": "Inteligência de Ameaças",
@@ -649,6 +671,17 @@ export const blogPostsPtMeta: BlogPostMeta[] = [
 ];
 
 export const blogPostsEsMeta: BlogPostMeta[] = [
+  {
+    "slug": "kubio-extendthemes-contas-admin-ocultas-wordpress",
+    "title": "Kubio y ExtendThemes: feeds de notificaciones comprometidos crean cuentas de administrador ocultas en sitios WordPress",
+    "category": "Inteligencia de Amenazas",
+    "excerpt": "El 6 de diciembre de 2026, investigadores confirmaron un compromiso en un sitio con Kubio AI Page Builder 2.9.5. La falla no estaba en el código del plugin: el feed remoto de notificaciones fue manipulado para ejecutar JavaScript en el panel de WordPress y, desde la sesión de un administrador, crear cuentas administrativas no autorizadas, una de ellas oculta de los listados.",
+    "date": "8 de diciembre de 2026",
+    "dateISO": "2026-12-08",
+    "readTime": "9 min de lectura",
+    "image": "/assets/blog/kubio-extendthemes-contas-admin-ocultas-wordpress-thumb.webp",
+    "author": "Equipo CyDef"
+  },
   {
     "slug": "windows-atualizacao-novembro-ntlm-falhas-autenticacao-cve-2026-118737",
     "title": "Windows: la actualización de noviembre de 2026 puede causar fallos de autenticación NTLM en aplicaciones y dispositivos de terceros",

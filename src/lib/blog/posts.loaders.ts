@@ -16,6 +16,10 @@ type Loader = () => Promise<BlogPost>;
  */
 const loaders: Record<string, Loader> = {
   // --- PT ---
+  "pt:kubio-extendthemes-contas-admin-ocultas-wordpress": () =>
+    import("./posts.kubio-extendthemes-contas-admin-ocultas-wordpress").then(
+      (m) => m.kubioExtendthemesContasAdminPost,
+    ),
   "pt:windows-atualizacao-novembro-ntlm-falhas-autenticacao-cve-2026-118737": () =>
     import("./posts.windows-atualizacao-novembro-ntlm-falhas-autenticacao-cve-2026-118737").then(
       (m) => m.windowsAtualizacaoNovembroNtlmPost,
@@ -81,6 +85,10 @@ const loaders: Record<string, Loader> = {
     import("./posts.noisytcp-linux").then((m) => m.noisytcpLinuxPost),
 
   // --- EN ---
+  "en:kubio-extendthemes-contas-admin-ocultas-wordpress": () =>
+    import("./posts.kubio-extendthemes-contas-admin-ocultas-wordpress.en").then(
+      (m) => m.kubioExtendthemesContasAdminPostEn,
+    ),
   "en:windows-atualizacao-novembro-ntlm-falhas-autenticacao-cve-2026-118737": () =>
     import("./posts.windows-atualizacao-novembro-ntlm-falhas-autenticacao-cve-2026-118737.en").then(
       (m) => m.windowsAtualizacaoNovembroNtlmPostEn,
@@ -149,6 +157,10 @@ const loaders: Record<string, Loader> = {
     ),
 
   // --- ES ---
+  "es:kubio-extendthemes-contas-admin-ocultas-wordpress": () =>
+    import("./posts.kubio-extendthemes-contas-admin-ocultas-wordpress.es").then(
+      (m) => m.kubioExtendthemesContasAdminPostEs,
+    ),
   "es:windows-atualizacao-novembro-ntlm-falhas-autenticacao-cve-2026-118737": () =>
     import("./posts.windows-atualizacao-novembro-ntlm-falhas-autenticacao-cve-2026-118737.es").then(
       (m) => m.windowsAtualizacaoNovembroNtlmPostEs,
