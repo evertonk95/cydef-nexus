@@ -21,8 +21,10 @@ import { apacheHttp2RcePostEn } from "./posts.apache-http2-rce.en";
 import { noisytcpLinuxPostEn } from "./posts.noisytcp-linux.en";
 import { whatsappAndroid3FalhasPostEn } from "./posts.whatsapp-android-3-falhas-exposicao-ip-exclusao-arquivos.en";
 import { windowsAtualizacaoNovembroNtlmPostEn } from "./posts.windows-atualizacao-novembro-ntlm-falhas-autenticacao-cve-2026-118737.en";
+import { exchangeServerCve2026145693PostEn } from "./posts.exchange-server-cve-2026-145693-spoofing-owa.en";
 
 export const blogPostsEn: BlogPost[] = [
+  exchangeServerCve2026145693PostEn,
   windowsAtualizacaoNovembroNtlmPostEn,
   whatsappAndroid3FalhasPostEn,
   wordpress715CorrecoesSegurancaPostEn,
