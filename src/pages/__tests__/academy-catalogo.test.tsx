@@ -11,7 +11,7 @@ import i18n, { ensureLang } from "@/i18n";
 vi.mock("@/lib/academy/catalogo-snapshot.json", () => ({
   default: {
     trilhas: [
-      { slug: "soc", titulo: "SOC", descricao: "Para quem quer trabalhar em SOC.", cursos: ["soc-analyst", "malware-analysis"] },
+      { slug: "soc", titulo: "SOC", descricao: "Para quem quer trabalhar em SOC.", cursos: ["soc-analyst", "curso-em-breve-teste"] },
       { slug: "certificacoes", titulo: "Certificações", descricao: "Preparatórios.", cursos: ["sc-900-prep"] },
     ],
     cursos: [
@@ -40,7 +40,7 @@ vi.mock("@/lib/academy/catalogo-snapshot.json", () => ({
         atualizado_em: "2026-11-19T12:00:00+00:00",
       },
       {
-        slug: "malware-analysis",
+        slug: "curso-em-breve-teste",
         titulo: "Análise de Malware para SOC",
         descricao: "Malware no contexto SOC.",
         nivel: "avancado",
@@ -146,7 +146,7 @@ describe("página do curso (catálogo do banco)", () => {
   });
 
   it("curso em breve: sem preço, com Avise-me por e-mail", () => {
-    const { container } = naRota("/pt/cursos/malware-analysis", "/pt/cursos/:courseId", <CoursePage />);
+    const { container } = naRota("/pt/cursos/curso-em-breve-teste", "/pt/cursos/:courseId", <CoursePage />);
     expect(screen.queryByRole("link", { name: /Comprar/ })).toBeNull();
     const avise = screen.getAllByRole("link", { name: "Avise-me por e-mail" });
     expect(avise[0]).toHaveAttribute("href", expect.stringContaining("mailto:academy@cydef.com.br"));
