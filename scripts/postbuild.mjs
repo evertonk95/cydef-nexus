@@ -90,6 +90,20 @@ for (const { from, to } of legacyRoutes) {
   );
 }
 
+// Cloudflare Pages (migração do site): o mesmo mapa vira _redirects com 301 de
+// verdade. No GitHub Pages o arquivo é ignorado e as páginas físicas acima
+// continuam valendo; no Pages o _redirects responde antes delas. Destino com
+// barra final, origem com e sem barra.
+{
+  const linhas = [];
+  for (const { from, to } of legacyRoutes) {
+    const semBarra = from.replace(/\/$/, "");
+    linhas.push(`${from} ${to} 301`);
+    if (semBarra) linhas.push(`${semBarra} ${to} 301`);
+  }
+  writeFileSync(join(DIST, "_redirects"), `${linhas.join("\n")}\n`);
+}
+
 // Canônica da raiz (etapa 77). Depois dos arquivos acima, que saem do template
 // SEM canônica. A URL é a mesma que o HeadSeo (src/lib/head-seo.tsx) emite para
 // a home do idioma padrão, na mesma forma do sitemap (COM barra final, via
