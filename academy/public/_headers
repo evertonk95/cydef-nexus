@@ -13,3 +13,14 @@
 
 /index.html
   Cache-Control: no-cache
+
+# Retorno do link de acesso: o token chega na query e sai da barra de
+# endereço no primeiro carregamento (lib/retorno.ts). Estes cabeçalhos fecham
+# o resto: nada de Referer com o endereço e nada guardado em cache.
+/entrar/retorno
+  Referrer-Policy: no-referrer
+  Cache-Control: no-store
+
+/entrar/retorno/
+  Referrer-Policy: no-referrer
+  Cache-Control: no-store
