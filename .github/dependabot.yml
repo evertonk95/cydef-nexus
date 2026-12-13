@@ -12,6 +12,12 @@ updates:
     open-pull-requests-limit: 10
     labels:
       - "dependencies"
+    ignore:
+      # TypeScript 7 fica bloqueado de proposito: o typescript-eslint ainda nao
+      # aceita typescript@7 na peer dependency. Ver #301.
+      - dependency-name: "typescript"
+        update-types:
+          - "version-update:semver-major"
     groups:
       react-ecosystem:
         patterns:
