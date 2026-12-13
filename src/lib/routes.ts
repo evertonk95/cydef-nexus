@@ -53,6 +53,12 @@ export const legacyPageSlugs: Record<Lang, Record<string, PageKey>> = {
  *  redirecionamento em `/<idioma>/<cursos|courses>/<id>/`. */
 export const legacyCoursePaths: Record<string, string> = {
   "cybersecurity-fundamentals": "/academy/gratuito",
+  // Saíram da vitrine na primeira leva do catálogo (decisão do Everton,
+  // 12/12/2026). Se algum voltar a aparecer, tire a linha dele daqui: o teste
+  // catalogo-redirects reprova curso que está no catálogo e na lista.
+  "blue-team-advanced": "/academy/catalogo",
+  "incident-investigation": "/academy/catalogo",
+  "malware-analysis": "/academy/catalogo",
 };
 
 /** Áreas de conteúdo com slug localizado (prefixo de rota, não página). */

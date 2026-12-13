@@ -317,7 +317,7 @@ export const blogPostsEn: BlogPost[] = [
         heading: "Next steps",
         paragraphs: [
           "1. Check the current version on the official versioning page (F02). 2. Audit rules, exceptions, dashboards, and playbooks referencing \"Defense Evasion\", \"TA0005\", \"T1562\", and sub-techniques. 3. Separate by intent: Stealth (hiding) versus Defense Impairment (disabling controls), and review the integrity monitoring priority of your controls. 4. Review coverage with the Navigator or your own spreadsheet, and consult CAR and D3FEND to close gaps. 5. Test any new rule in a controlled environment, with known events, before production.",
-          "If your team is starting to structure this work, CyDef's Blue Team practices (https://www.cydef.com.br/servicos#blue-team) and SOC services (https://www.cydef.com.br/servicos#soc) are starting points for designing the service; detection training continues at CyDef Academy (https://www.cydef.com.br/academy).",
+          "If your team is starting to structure this work, the Blue Team practices and SOC services of CyDef's consulting (https://www.cydef.com.br/en/consulting/#servicos) are starting points for designing the service; detection training continues at CyDef Academy (https://www.cydef.com.br/en/academy/).",
         ],
         lists: [],
       },

@@ -73,5 +73,26 @@ export async function loadLegacyRoutes() {
       });
     }
   }
+  // Endereços sem idioma e índices de área (Search Console, 12/12/2026: 10
+  // URLs em 404, todas de outubro). O site só publica com prefixo de idioma;
+  // estes atalhos levam para a versão em português (idioma dos cursos e da
+  // marca). Nada aqui entra no sitemap.
+  //   /<slug-pt>/           -> /pt/<slug-pt>/        (sobre, blog, academy...)
+  //   /<slug-antigo-pt>/    -> /pt/<página atual>/   (servicos -> consultoria)
+  //   /cursos/<id>/         -> curso em pt, ou o destino do curso removido
+  //   /<idioma>/<área>/     -> /<idioma>/academy/catalogo/ (área não é página)
+  const jaTem = new Set(out.map((r) => r.from));
+  const add = (from, to) => {
+    const f = withTrailingSlash(from);
+    if (jaTem.has(f)) return;
+    jaTem.add(f);
+    out.push({ from: f, to: withTrailingSlash(to) });
+  };
+  for (const key of Object.keys(pageSlugs)) add(`/${pageSlugs[key].pt}`, `/pt/${pageSlugs[key].pt}`);
+  for (const [slug, key] of Object.entries(legacyPageSlugs.pt)) add(`/${slug}`, `/pt/${pageSlugs[key].pt}`);
+  const areaPt = contentAreaSlugs.courses.pt;
+  for (const { slug } of cursosMeta) add(`/${areaPt}/${slug}`, `/pt/${areaPt}/${slug}`);
+  for (const [id, destino] of Object.entries(legacyCoursePaths)) add(`/${areaPt}/${id}`, `/pt${destino}`);
+  for (const lang of Object.keys(legacyPageSlugs)) add(`/${lang}/${contentAreaSlugs.courses[lang]}`, `/${lang}/academy/catalogo`);
   return out;
 }

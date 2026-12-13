@@ -19,7 +19,6 @@ export const L = (path: string): string => {
   return localizePath(path, lang, "pt");
 };
 
-/** WhatsApp desativado até novo número (Everton, 11/11/2026). */
 /** Strips the language prefix from a pathname. */
 export const stripLang = (pathname: string): string => {
   const parts = pathname.split("/");
