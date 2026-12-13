@@ -1,4 +1,9 @@
 import { extraPosts } from "./posts-extra.generated";
+import { apacheHttp2H2oodwinkPost } from "./posts.apache-http2-h2oodwink-rce-cve-2026-137827";
+import { kubioExtendthemesContasAdminPost } from "./posts.kubio-extendthemes-contas-admin-ocultas-wordpress";
+import { exchangeServerCve2026145693Post } from "./posts.exchange-server-cve-2026-145693-spoofing-owa";
+import { opensshComputadoresQuanticosPost } from "./posts.openssh-computadores-quanticos-descriptografia-trafico-ssh";
+import { debianKernelDsa65281Post } from "./posts.debian-kernel-dsa-6528-1";
 import { windowsAtualizacaoNovembroNtlmPost } from "./posts.windows-atualizacao-novembro-ntlm-falhas-autenticacao-cve-2026-118737";
 import { whatsappAndroid3FalhasPost } from "./posts.whatsapp-android-3-falhas-exposicao-ip-exclusao-arquivos";
 import { stingybasiliskSmbPipesPost } from "./posts.stingybasilisk-smb-pipes-nomeados-espionagem";
@@ -33,6 +38,11 @@ import type { Lang } from "@/i18n";
  * para o chunk inicial e o LCP regride. Se precisar só de listagem, use meta.
  */
 export const blogPosts: BlogPost[] = [
+  apacheHttp2H2oodwinkPost,
+  kubioExtendthemesContasAdminPost,
+  exchangeServerCve2026145693Post,
+  opensshComputadoresQuanticosPost,
+  debianKernelDsa65281Post,
   windowsAtualizacaoNovembroNtlmPost,
   whatsappAndroid3FalhasPost,
   wordpress715CorrecoesSegurancaPost,
