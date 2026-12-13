@@ -6,6 +6,61 @@ import type { BlogPostMeta } from "./posts";
 
 export const blogPostsEnMeta: BlogPostMeta[] = [
   {
+    "slug": "apache-http2-h2oodwink-rce-cve-2026-137827",
+    "title": "Apache HTTP/2: critical flaw in mod_http2 allows remote code execution without authentication",
+    "category": "Threat Intelligence",
+    "excerpt": "A race condition in hostname lookup operations inside mod_http2 lets unauthenticated attackers corrupt server memory and, under specific configurations, execute code. The flaw affects Apache HTTP Server 2.4.17 through 2.4.71 and is fixed in 2.4.72, tracked as CVE-2026-137827.",
+    "date": "December 12, 2026",
+    "dateISO": "2026-12-12",
+    "readTime": "7 min",
+    "image": "/assets/blog/apache-http2-h2oodwink-rce-cve-2026-137827-capa.webp",
+    "author": "CyDef Team"
+  },
+  {
+    "slug": "kubio-extendthemes-contas-admin-ocultas-wordpress",
+    "title": "Kubio and ExtendThemes: compromised notification feeds create hidden administrator accounts on WordPress sites",
+    "category": "Threat Intelligence",
+    "excerpt": "On December 6, 2026, researchers confirmed a compromise on a site running Kubio AI Page Builder 2.9.5. The flaw was not in the plugin code: the remote notification feed was tampered with to run JavaScript in the WordPress dashboard and, from an administrator session, create unauthorized administrator accounts, one of them hidden from listings.",
+    "date": "December 8, 2026",
+    "dateISO": "2026-12-08",
+    "readTime": "9 min read",
+    "image": "/assets/blog/kubio-extendthemes-contas-admin-ocultas-wordpress-thumb.webp",
+    "author": "CyDef Team"
+  },
+  {
+    "slug": "exchange-server-cve-2026-145693-spoofing-owa",
+    "title": "Exchange Server: spoofing CVE-2026-145693 is actively exploited and runs scripts inside webmail sessions",
+    "category": "Threat Intelligence",
+    "excerpt": "On December 6, 2026, Microsoft confirmed active exploitation of a spoofing flaw in Outlook on the web, rated 9.3 in the MSRC. A specially crafted email can run JavaScript in the victim's webmail session on on-premises Exchange Server, which allows reading or sending messages without the user's knowledge. Exchange Online is not affected, and no security update had been released as of the sources.",
+    "date": "December 8, 2026",
+    "dateISO": "2026-12-08",
+    "readTime": "7 min",
+    "image": "/assets/blog/exchange-server-cve-2026-145693-spoofing-owa-capa.webp",
+    "author": "CyDef Team"
+  },
+  {
+    "slug": "openssh-computadores-quanticos-descriptografia-trafico-ssh",
+    "title": "OpenSSH warns hackers could decrypt today's SSH traffic using future quantum computers",
+    "category": "Threat Intelligence",
+    "excerpt": "Starting with OpenSSH 10.1, released in October 2025, the client displays a warning by default whenever a connection negotiates a key exchange method that was not designed to resist quantum attacks. The warning does not mean the connection was intercepted or that current quantum computers can decrypt it: it signals the risk of 'store now, decrypt later', should a future quantum computer recover the shared secret from a recording of the traffic.",
+    "date": "December 7, 2026",
+    "dateISO": "2026-12-07",
+    "readTime": "6 min read",
+    "image": "/assets/blog/openssh-computadores-quanticos-descriptografia-trafico-ssh-thumb.webp",
+    "author": "CyDef Team"
+  },
+  {
+    "slug": "debian-kernel-dsa-6528-1-vulnerabilidades",
+    "title": "Debian Security Update Fixes 1,313 Vulnerabilities in the Linux Kernel",
+    "category": "Threat Intelligence",
+    "excerpt": "Debian published advisory DSA-6528-1 with fixes for 1,313 CVE entries in the Linux kernel of the stable release Trixie, flaws that can lead to privilege escalation, denial of service, and information leaks.",
+    "date": "October 6, 2026",
+    "dateISO": "2026-10-06",
+    "readTime": "6 min read",
+    "image": "/assets/blog/debian-kernel-dsa-6528-1-thumb.webp",
+    "author": "CyDef Team"
+  },
+  {
     "slug": "windows-atualizacao-novembro-ntlm-falhas-autenticacao-cve-2026-118737",
     "title": "Windows: November 2026 update may cause NTLM authentication failures in third-party apps and devices",
     "category": "Threat Intelligence",
@@ -328,6 +383,61 @@ export const blogPostsEnMeta: BlogPostMeta[] = [
 
 export const blogPostsPtMeta: BlogPostMeta[] = [
   {
+    "slug": "apache-http2-h2oodwink-rce-cve-2026-137827",
+    "title": "Apache HTTP/2: falha crítica no mod_http2 permite execução remota de código sem autenticação",
+    "category": "Inteligência de Ameaças",
+    "excerpt": "Uma condição de corrida em operações de lookup de hostname no mod_http2 permite que atacantes não autenticados corrompam a memória do servidor e, em configurações específicas, executem código. A falha afeta o Apache HTTP Server de 2.4.17 a 2.4.71 e foi corrigida na versão 2.4.72, com registro na CVE-2026-137827.",
+    "date": "12 de Dezembro, 2026",
+    "dateISO": "2026-12-12",
+    "readTime": "7 min",
+    "image": "/assets/blog/apache-http2-h2oodwink-rce-cve-2026-137827-capa.webp",
+    "author": "Equipe CyDef"
+  },
+  {
+    "slug": "kubio-extendthemes-contas-admin-ocultas-wordpress",
+    "title": "Kubio e ExtendThemes: feeds de notificação comprometidos criam contas de administrador ocultas em sites WordPress",
+    "category": "Inteligência de Ameaças",
+    "excerpt": "Em 6 de dezembro de 2026, pesquisadores confirmaram um comprometimento em um site com o Kubio AI Page Builder 2.9.5. A falha não estava no código do plugin: o feed remoto de notificações foi adulterado para executar JavaScript no painel do WordPress e, a partir da sessão de um administrador, criar contas administrativas não autorizadas, uma delas oculta das listagens.",
+    "date": "8 de Dezembro, 2026",
+    "dateISO": "2026-12-08",
+    "readTime": "9 min",
+    "image": "/assets/blog/kubio-extendthemes-contas-admin-ocultas-wordpress-thumb.webp",
+    "author": "Equipe CyDef"
+  },
+  {
+    "slug": "exchange-server-cve-2026-145693-spoofing-owa",
+    "title": "Exchange Server: spoofing CVE-2026-145693 é explorado ativamente e executa scripts em sessões de webmail",
+    "category": "Inteligência de Ameaças",
+    "excerpt": "A Microsoft confirmou em 6 de dezembro de 2026 a exploração ativa de uma falha de spoofing no Outlook na web, classificada como 9,3 no MSRC. Um e-mail especialmente criado pode executar JavaScript na sessão de webmail da vítima em Exchange Server local, o que permite ler ou enviar mensagens sem o conhecimento do usuário. Exchange Online não é afetado, e não havia atualização de segurança publicada até a data das fontes.",
+    "date": "8 de Dezembro, 2026",
+    "dateISO": "2026-12-08",
+    "readTime": "7 min",
+    "image": "/assets/blog/exchange-server-cve-2026-145693-spoofing-owa-capa.webp",
+    "author": "Equipe CyDef"
+  },
+  {
+    "slug": "openssh-computadores-quanticos-descriptografia-trafico-ssh",
+    "title": "OpenSSH alerta que hackers podem descriptografar o tráfego SSH atual usando futuros computadores quânticos",
+    "category": "Inteligência de Ameaças",
+    "excerpt": "A partir do OpenSSH 10.1, lançado em outubro de 2025, o cliente passou a exibir um aviso por padrão sempre que uma conexão negocia um método de troca de chaves que não foi projetado para resistir a ataques quânticos. O aviso não indica que a conexão foi interceptada nem que computadores quânticos atuais conseguem descriptografá-la: ele sinaliza o risco de 'guardar agora, descriptografar depois', caso um computador quântico futuro consiga recuperar o segredo compartilhado a partir de uma gravação do tráfego.",
+    "date": "7 de Dezembro, 2026",
+    "dateISO": "2026-12-07",
+    "readTime": "6 min",
+    "image": "/assets/blog/openssh-computadores-quanticos-descriptografia-trafico-ssh-thumb.webp",
+    "author": "Equipe CyDef"
+  },
+  {
+    "slug": "debian-kernel-dsa-6528-1-vulnerabilidades",
+    "title": "Atualização de segurança do Debian corrige 1.313 vulnerabilidades no kernel Linux",
+    "category": "Inteligência de Ameaças",
+    "excerpt": "O Debian publicou o alerta DSA-6528-1 com correções para 1.313 entradas CVE no kernel Linux da versão estável Trixie, falhas que podem levar à elevação de privilégios, negação de serviço e vazamento de informações.",
+    "date": "6 de Outubro, 2026",
+    "dateISO": "2026-10-06",
+    "readTime": "6 min",
+    "image": "/assets/blog/debian-kernel-dsa-6528-1-thumb.webp",
+    "author": "Equipe CyDef"
+  },
+  {
     "slug": "windows-atualizacao-novembro-ntlm-falhas-autenticacao-cve-2026-118737",
     "title": "Windows: atualização de novembro de 2026 pode causar falhas de autenticação NTLM em aplicativos e dispositivos de terceiros",
     "category": "Inteligência de Ameaças",
@@ -649,6 +759,61 @@ export const blogPostsPtMeta: BlogPostMeta[] = [
 ];
 
 export const blogPostsEsMeta: BlogPostMeta[] = [
+  {
+    "slug": "apache-http2-h2oodwink-rce-cve-2026-137827",
+    "title": "Apache HTTP/2: fallo crítico en mod_http2 permite ejecución remota de código sin autenticación",
+    "category": "Inteligencia de Amenazas",
+    "excerpt": "Una condición de carrera en operaciones de lookup de hostname dentro de mod_http2 permite que atacantes no autenticados corrompan la memoria del servidor y, con configuraciones específicas, ejecuten código. El fallo afecta a Apache HTTP Server de 2.4.17 a 2.4.71 y se corrige en 2.4.72, registrado como CVE-2026-137827.",
+    "date": "12 de diciembre de 2026",
+    "dateISO": "2026-12-12",
+    "readTime": "7 min",
+    "image": "/assets/blog/apache-http2-h2oodwink-rce-cve-2026-137827-capa.webp",
+    "author": "Equipo CyDef"
+  },
+  {
+    "slug": "kubio-extendthemes-contas-admin-ocultas-wordpress",
+    "title": "Kubio y ExtendThemes: feeds de notificaciones comprometidos crean cuentas de administrador ocultas en sitios WordPress",
+    "category": "Inteligencia de Amenazas",
+    "excerpt": "El 6 de diciembre de 2026, investigadores confirmaron un compromiso en un sitio con Kubio AI Page Builder 2.9.5. La falla no estaba en el código del plugin: el feed remoto de notificaciones fue manipulado para ejecutar JavaScript en el panel de WordPress y, desde la sesión de un administrador, crear cuentas administrativas no autorizadas, una de ellas oculta de los listados.",
+    "date": "8 de diciembre de 2026",
+    "dateISO": "2026-12-08",
+    "readTime": "9 min de lectura",
+    "image": "/assets/blog/kubio-extendthemes-contas-admin-ocultas-wordpress-thumb.webp",
+    "author": "Equipo CyDef"
+  },
+  {
+    "slug": "exchange-server-cve-2026-145693-spoofing-owa",
+    "title": "Exchange Server: el spoofing CVE-2026-145693 se explota activamente y ejecuta scripts en sesiones de webmail",
+    "category": "Inteligencia de Amenazas",
+    "excerpt": "El 6 de diciembre de 2026, Microsoft confirmó la explotación activa de una falla de spoofing en Outlook en la web, calificada con 9,3 en el MSRC. Un correo especialmente creado puede ejecutar JavaScript en la sesión de webmail de la víctima en Exchange Server local, lo que permite leer o enviar mensajes sin conocimiento del usuario. Exchange Online no está afectado y no había actualización de seguridad publicada en la fecha de las fuentes.",
+    "date": "8 de Diciembre, 2026",
+    "dateISO": "2026-12-08",
+    "readTime": "7 min",
+    "image": "/assets/blog/exchange-server-cve-2026-145693-spoofing-owa-capa.webp",
+    "author": "Equipo CyDef"
+  },
+  {
+    "slug": "openssh-computadores-quanticos-descriptografia-trafico-ssh",
+    "title": "OpenSSH advierte que hackers podrían descifrar el tráfico SSH actual usando futuros ordenadores cuánticos",
+    "category": "Inteligencia de Amenazas",
+    "excerpt": "A partir de OpenSSH 10.1, publicado en octubre de 2025, el cliente muestra un aviso por defecto siempre que una conexión negocia un método de intercambio de claves que no fue diseñado para resistir ataques cuánticos. El aviso no indica que la conexión fue interceptada ni que los ordenadores cuánticos actuales puedan descifrarla: señala el riesgo de 'guardar ahora, descifrar después', en caso de que un futuro ordenador cuántico recupere el secreto compartido a partir de una grabación del tráfico.",
+    "date": "7 de diciembre de 2026",
+    "dateISO": "2026-12-07",
+    "readTime": "6 min de lectura",
+    "image": "/assets/blog/openssh-computadores-quanticos-descriptografia-trafico-ssh-thumb.webp",
+    "author": "Equipo CyDef"
+  },
+  {
+    "slug": "debian-kernel-dsa-6528-1-vulnerabilidades",
+    "title": "Actualización de seguridad de Debian corrige 1.313 vulnerabilidades en el kernel Linux",
+    "category": "Inteligencia de Amenazas",
+    "excerpt": "Debian publicó el aviso DSA-6528-1 con correcciones para 1.313 entradas CVE en el kernel Linux de la versión estable Trixie, fallas que pueden llevar a la elevación de privilegios, denegación de servicio y filtración de información.",
+    "date": "6 de octubre de 2026",
+    "dateISO": "2026-10-06",
+    "readTime": "6 min de lectura",
+    "image": "/assets/blog/debian-kernel-dsa-6528-1-thumb.webp",
+    "author": "Equipo CyDef"
+  },
   {
     "slug": "windows-atualizacao-novembro-ntlm-falhas-autenticacao-cve-2026-118737",
     "title": "Windows: la actualización de noviembre de 2026 puede causar fallos de autenticación NTLM en aplicaciones y dispositivos de terceros",

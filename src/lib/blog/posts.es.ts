@@ -21,8 +21,18 @@ import { apacheHttp2RcePostEs } from "./posts.apache-http2-rce.es";
 import { noisytcpLinuxPostEs } from "./posts.noisytcp-linux.es";
 import { whatsappAndroid3FalhasPostEs } from "./posts.whatsapp-android-3-falhas-exposicao-ip-exclusao-arquivos.es";
 import { windowsAtualizacaoNovembroNtlmPostEs } from "./posts.windows-atualizacao-novembro-ntlm-falhas-autenticacao-cve-2026-118737.es";
+import { apacheHttp2H2oodwinkPostEs } from "./posts.apache-http2-h2oodwink-rce-cve-2026-137827.es";
+import { kubioExtendthemesContasAdminPostEs } from "./posts.kubio-extendthemes-contas-admin-ocultas-wordpress.es";
+import { exchangeServerCve2026145693PostEs } from "./posts.exchange-server-cve-2026-145693-spoofing-owa.es";
+import { opensshComputadoresQuanticosPostEs } from "./posts.openssh-computadores-quanticos-descriptografia-trafico-ssh.es";
+import { debianKernelDsa65281PostEs } from "./posts.debian-kernel-dsa-6528-1.es";
 
 export const blogPostsEs: BlogPost[] = [
+  apacheHttp2H2oodwinkPostEs,
+  kubioExtendthemesContasAdminPostEs,
+  exchangeServerCve2026145693PostEs,
+  opensshComputadoresQuanticosPostEs,
+  debianKernelDsa65281PostEs,
   windowsAtualizacaoNovembroNtlmPostEs,
   whatsappAndroid3FalhasPostEs,
   wordpress715CorrecoesSegurancaPostEs,

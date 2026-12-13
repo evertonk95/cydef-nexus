@@ -16,6 +16,26 @@ type Loader = () => Promise<BlogPost>;
  */
 const loaders: Record<string, Loader> = {
   // --- PT ---
+  "pt:apache-http2-h2oodwink-rce-cve-2026-137827": () =>
+    import("./posts.apache-http2-h2oodwink-rce-cve-2026-137827").then(
+      (m) => m.apacheHttp2H2oodwinkPost,
+    ),
+  "pt:kubio-extendthemes-contas-admin-ocultas-wordpress": () =>
+    import("./posts.kubio-extendthemes-contas-admin-ocultas-wordpress").then(
+      (m) => m.kubioExtendthemesContasAdminPost,
+    ),
+  "pt:exchange-server-cve-2026-145693-spoofing-owa": () =>
+    import("./posts.exchange-server-cve-2026-145693-spoofing-owa").then(
+      (m) => m.exchangeServerCve2026145693Post,
+    ),
+  "pt:openssh-computadores-quanticos-descriptografia-trafico-ssh": () =>
+    import("./posts.openssh-computadores-quanticos-descriptografia-trafico-ssh").then(
+      (m) => m.opensshComputadoresQuanticosPost,
+    ),
+  "pt:debian-kernel-dsa-6528-1-vulnerabilidades": () =>
+    import("./posts.debian-kernel-dsa-6528-1").then(
+      (m) => m.debianKernelDsa65281Post,
+    ),
   "pt:windows-atualizacao-novembro-ntlm-falhas-autenticacao-cve-2026-118737": () =>
     import("./posts.windows-atualizacao-novembro-ntlm-falhas-autenticacao-cve-2026-118737").then(
       (m) => m.windowsAtualizacaoNovembroNtlmPost,
@@ -81,6 +101,26 @@ const loaders: Record<string, Loader> = {
     import("./posts.noisytcp-linux").then((m) => m.noisytcpLinuxPost),
 
   // --- EN ---
+  "en:apache-http2-h2oodwink-rce-cve-2026-137827": () =>
+    import("./posts.apache-http2-h2oodwink-rce-cve-2026-137827.en").then(
+      (m) => m.apacheHttp2H2oodwinkPostEn,
+    ),
+  "en:kubio-extendthemes-contas-admin-ocultas-wordpress": () =>
+    import("./posts.kubio-extendthemes-contas-admin-ocultas-wordpress.en").then(
+      (m) => m.kubioExtendthemesContasAdminPostEn,
+    ),
+  "en:exchange-server-cve-2026-145693-spoofing-owa": () =>
+    import("./posts.exchange-server-cve-2026-145693-spoofing-owa.en").then(
+      (m) => m.exchangeServerCve2026145693PostEn,
+    ),
+  "en:openssh-computadores-quanticos-descriptografia-trafico-ssh": () =>
+    import("./posts.openssh-computadores-quanticos-descriptografia-trafico-ssh.en").then(
+      (m) => m.opensshComputadoresQuanticosPostEn,
+    ),
+  "en:debian-kernel-dsa-6528-1-vulnerabilidades": () =>
+    import("./posts.debian-kernel-dsa-6528-1.en").then(
+      (m) => m.debianKernelDsa65281PostEn,
+    ),
   "en:windows-atualizacao-novembro-ntlm-falhas-autenticacao-cve-2026-118737": () =>
     import("./posts.windows-atualizacao-novembro-ntlm-falhas-autenticacao-cve-2026-118737.en").then(
       (m) => m.windowsAtualizacaoNovembroNtlmPostEn,
@@ -149,6 +189,26 @@ const loaders: Record<string, Loader> = {
     ),
 
   // --- ES ---
+  "es:apache-http2-h2oodwink-rce-cve-2026-137827": () =>
+    import("./posts.apache-http2-h2oodwink-rce-cve-2026-137827.es").then(
+      (m) => m.apacheHttp2H2oodwinkPostEs,
+    ),
+  "es:kubio-extendthemes-contas-admin-ocultas-wordpress": () =>
+    import("./posts.kubio-extendthemes-contas-admin-ocultas-wordpress.es").then(
+      (m) => m.kubioExtendthemesContasAdminPostEs,
+    ),
+  "es:exchange-server-cve-2026-145693-spoofing-owa": () =>
+    import("./posts.exchange-server-cve-2026-145693-spoofing-owa.es").then(
+      (m) => m.exchangeServerCve2026145693PostEs,
+    ),
+  "es:openssh-computadores-quanticos-descriptografia-trafico-ssh": () =>
+    import("./posts.openssh-computadores-quanticos-descriptografia-trafico-ssh.es").then(
+      (m) => m.opensshComputadoresQuanticosPostEs,
+    ),
+  "es:debian-kernel-dsa-6528-1-vulnerabilidades": () =>
+    import("./posts.debian-kernel-dsa-6528-1.es").then(
+      (m) => m.debianKernelDsa65281PostEs,
+    ),
   "es:windows-atualizacao-novembro-ntlm-falhas-autenticacao-cve-2026-118737": () =>
     import("./posts.windows-atualizacao-novembro-ntlm-falhas-autenticacao-cve-2026-118737.es").then(
       (m) => m.windowsAtualizacaoNovembroNtlmPostEs,
