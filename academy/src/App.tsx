@@ -34,6 +34,8 @@ const AprovacoesInstrutor = lazy(() => import("@/pages/instrutor/Aprovacoes"));
 const TrilhasInstrutor = lazy(() => import("@/pages/instrutor/Trilhas"));
 const VendasInstrutor = lazy(() => import("@/pages/instrutor/Vendas"));
 const EmpresasInstrutor = lazy(() => import("@/pages/instrutor/Empresas"));
+const InoraDocsInstrutor = lazy(() => import("@/pages/instrutor/InoraDocs"));
+const InoraDocs = lazy(() => import("@/pages/InoraDocs"));
 const Convites = lazy(() => import("@/pages/Convites"));
 const Missoes = lazy(() => import("@/pages/Missoes"));
 const Missao = lazy(() => import("@/pages/Missao"));
@@ -69,6 +71,8 @@ export function App({ config, sb, queryClient }: { config: Config; sb: SupabaseC
                       <Route path="missoes/:slug" element={<Missao />} />
                       <Route path="empresa" element={<MinhasEmpresasGestao />} />
                       <Route path="empresa/:id" element={<Empresa />} />
+                      <Route path="inora/docs" element={<InoraDocs />} />
+                      <Route path="inora/docs/:slug" element={<InoraDocs />} />
                       <Route path="catalogo" element={<Catalogo />} />
                       <Route path="catalogo/:slug" element={<CursoCatalogo />} />
                       <Route path="cursos/:slug" element={<Curso />} />
@@ -91,6 +95,7 @@ export function App({ config, sb, queryClient }: { config: Config; sb: SupabaseC
                         <Route path="trilhas" element={<TrilhasInstrutor />} />
                         <Route path="vendas" element={<VendasInstrutor />} />
                         <Route path="empresas" element={<EmpresasInstrutor />} />
+                        <Route path="inora-docs" element={<InoraDocsInstrutor />} />
                       </Route>
                       <Route path="*" element={<NaoEncontrado />} />
                     </Route>

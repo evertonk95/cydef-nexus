@@ -29,6 +29,7 @@ export default function AreaInstrutor() {
     { para: "/instrutor/trilhas", rotulo: "Trilhas", fim: true, admin: true },
     { para: "/instrutor/vendas", rotulo: "Vendas", fim: true, admin: true },
     { para: "/instrutor/empresas", rotulo: "Empresas", fim: true, admin: true },
+    { para: "/instrutor/inora-docs", rotulo: "Docs do Inora", fim: true, admin: true },
     { para: "/instrutor/boletim", rotulo: "Boletim do SOC", fim: true, admin: true },
     { para: "/instrutor/equipe", rotulo: "Equipe", fim: true, admin: true },
     { para: "/instrutor/perfil", rotulo: "Perfil de instrutor", fim: true, admin: false },
