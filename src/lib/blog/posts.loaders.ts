@@ -16,6 +16,10 @@ type Loader = () => Promise<BlogPost>;
  */
 const loaders: Record<string, Loader> = {
   // --- PT ---
+  "pt:apache-http2-h2oodwink-rce-cve-2026-137827": () =>
+    import("./posts.apache-http2-h2oodwink-rce-cve-2026-137827").then(
+      (m) => m.apacheHttp2H2oodwinkPost,
+    ),
   "pt:windows-atualizacao-novembro-ntlm-falhas-autenticacao-cve-2026-118737": () =>
     import("./posts.windows-atualizacao-novembro-ntlm-falhas-autenticacao-cve-2026-118737").then(
       (m) => m.windowsAtualizacaoNovembroNtlmPost,
@@ -81,6 +85,10 @@ const loaders: Record<string, Loader> = {
     import("./posts.noisytcp-linux").then((m) => m.noisytcpLinuxPost),
 
   // --- EN ---
+  "en:apache-http2-h2oodwink-rce-cve-2026-137827": () =>
+    import("./posts.apache-http2-h2oodwink-rce-cve-2026-137827.en").then(
+      (m) => m.apacheHttp2H2oodwinkPostEn,
+    ),
   "en:windows-atualizacao-novembro-ntlm-falhas-autenticacao-cve-2026-118737": () =>
     import("./posts.windows-atualizacao-novembro-ntlm-falhas-autenticacao-cve-2026-118737.en").then(
       (m) => m.windowsAtualizacaoNovembroNtlmPostEn,
@@ -149,6 +157,10 @@ const loaders: Record<string, Loader> = {
     ),
 
   // --- ES ---
+  "es:apache-http2-h2oodwink-rce-cve-2026-137827": () =>
+    import("./posts.apache-http2-h2oodwink-rce-cve-2026-137827.es").then(
+      (m) => m.apacheHttp2H2oodwinkPostEs,
+    ),
   "es:windows-atualizacao-novembro-ntlm-falhas-autenticacao-cve-2026-118737": () =>
     import("./posts.windows-atualizacao-novembro-ntlm-falhas-autenticacao-cve-2026-118737.es").then(
       (m) => m.windowsAtualizacaoNovembroNtlmPostEs,

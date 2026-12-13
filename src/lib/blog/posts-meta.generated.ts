@@ -6,6 +6,17 @@ import type { BlogPostMeta } from "./posts";
 
 export const blogPostsEnMeta: BlogPostMeta[] = [
   {
+    "slug": "apache-http2-h2oodwink-rce-cve-2026-137827",
+    "title": "Apache HTTP/2: critical flaw in mod_http2 allows remote code execution without authentication",
+    "category": "Threat Intelligence",
+    "excerpt": "A race condition in hostname lookup operations inside mod_http2 lets unauthenticated attackers corrupt server memory and, under specific configurations, execute code. The flaw affects Apache HTTP Server 2.4.17 through 2.4.71 and is fixed in 2.4.72, tracked as CVE-2026-137827.",
+    "date": "December 12, 2026",
+    "dateISO": "2026-12-12",
+    "readTime": "7 min",
+    "image": "/assets/blog/apache-http2-h2oodwink-rce-cve-2026-137827-capa.webp",
+    "author": "CyDef Team"
+  },
+  {
     "slug": "windows-atualizacao-novembro-ntlm-falhas-autenticacao-cve-2026-118737",
     "title": "Windows: November 2026 update may cause NTLM authentication failures in third-party apps and devices",
     "category": "Threat Intelligence",
@@ -328,6 +339,17 @@ export const blogPostsEnMeta: BlogPostMeta[] = [
 
 export const blogPostsPtMeta: BlogPostMeta[] = [
   {
+    "slug": "apache-http2-h2oodwink-rce-cve-2026-137827",
+    "title": "Apache HTTP/2: falha crítica no mod_http2 permite execução remota de código sem autenticação",
+    "category": "Inteligência de Ameaças",
+    "excerpt": "Uma condição de corrida em operações de lookup de hostname no mod_http2 permite que atacantes não autenticados corrompam a memória do servidor e, em configurações específicas, executem código. A falha afeta o Apache HTTP Server de 2.4.17 a 2.4.71 e foi corrigida na versão 2.4.72, com registro na CVE-2026-137827.",
+    "date": "12 de Dezembro, 2026",
+    "dateISO": "2026-12-12",
+    "readTime": "7 min",
+    "image": "/assets/blog/apache-http2-h2oodwink-rce-cve-2026-137827-capa.webp",
+    "author": "Equipe CyDef"
+  },
+  {
     "slug": "windows-atualizacao-novembro-ntlm-falhas-autenticacao-cve-2026-118737",
     "title": "Windows: atualização de novembro de 2026 pode causar falhas de autenticação NTLM em aplicativos e dispositivos de terceiros",
     "category": "Inteligência de Ameaças",
@@ -649,6 +671,17 @@ export const blogPostsPtMeta: BlogPostMeta[] = [
 ];
 
 export const blogPostsEsMeta: BlogPostMeta[] = [
+  {
+    "slug": "apache-http2-h2oodwink-rce-cve-2026-137827",
+    "title": "Apache HTTP/2: fallo crítico en mod_http2 permite ejecución remota de código sin autenticación",
+    "category": "Inteligencia de Amenazas",
+    "excerpt": "Una condición de carrera en operaciones de lookup de hostname dentro de mod_http2 permite que atacantes no autenticados corrompan la memoria del servidor y, con configuraciones específicas, ejecuten código. El fallo afecta a Apache HTTP Server de 2.4.17 a 2.4.71 y se corrige en 2.4.72, registrado como CVE-2026-137827.",
+    "date": "12 de diciembre de 2026",
+    "dateISO": "2026-12-12",
+    "readTime": "7 min",
+    "image": "/assets/blog/apache-http2-h2oodwink-rce-cve-2026-137827-capa.webp",
+    "author": "Equipo CyDef"
+  },
   {
     "slug": "windows-atualizacao-novembro-ntlm-falhas-autenticacao-cve-2026-118737",
     "title": "Windows: la actualización de noviembre de 2026 puede causar fallos de autenticación NTLM en aplicaciones y dispositivos de terceros",
