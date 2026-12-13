@@ -12,15 +12,38 @@ import {
   Lock,
   ScrollText,
   GitPullRequest,
+  ListChecks,
+  FingerprintPattern,
+  PlugZap,
+  Building,
+  FlaskRound,
+  CalendarClock,
   CircleDot,
   GitFork,
   ArrowRight,
 } from "lucide-react";
 
+/** Cor do selo por estado, na mesma ordem da legenda: em desenvolvimento,
+ * validação interna, público e disponível. A cor diz o estado; a cor de
+ * identidade de cada artefato fica no ícone e no subtítulo. */
+const STATE_TONES = [
+  "bg-white/5 border-white/10 text-neutral-300",
+  "bg-amber-500/10 border-amber-500/30 text-amber-400",
+  "bg-emerald-500/10 border-emerald-500/30 text-emerald-400",
+  "bg-emerald-500/10 border-emerald-500/30 text-emerald-400",
+];
+
+const INORA_GROUP_ICONS = [ListChecks, FingerprintPattern, PlugZap, Building];
+
+const DEMO_MAILTO = (subject: string) =>
+  `mailto:contato@cydef.com.br?subject=${encodeURIComponent(subject)}`;
+
 /**
  * CyDef Labs (F3 - primeiro artefato real: CyDef Inora; F5 - framework público).
- * Catálogo honesto: só o que existe de verdade; estado interno de validação
- * declarado sem vitrine. Nada de "em breve", nada de data, nada de demo.
+ * Catálogo honesto: só o que existe de verdade, com o estado real de cada
+ * artefato. Desde dez/2026 o Inora está na versão 1.0 (Disponível): o card
+ * resume as capacidades em quatro blocos e leva à página do produto e à
+ * demonstração; o detalhe técnico fica na página do Inora.
  * O framework é PT-first (decisão 04/09/2026): o card só é listado no idioma
  * em que a página existe (hoje PT; EN/ES quando a tradução chegar — Fase 10).
  */
@@ -32,7 +55,10 @@ const Labs = () => {
     state: string;
     desc: string;
   }[];
-  const inoraFacts = t("labs.inoraFacts", { returnObjects: true }) as string[];
+  const inoraGroups = t("labs.inoraGroups", { returnObjects: true }) as {
+    title: string;
+    desc: string;
+  }[];
   const fwFacts = t("labs.fwFacts", { returnObjects: true }) as string[];
   const showFramework = hasLabsArtifactFor(
     "siem-health-maturity-framework",
@@ -75,12 +101,14 @@ const Labs = () => {
               </p>
             </div>
             <div className="grid sm:grid-cols-2 lg:grid-cols-4 gap-6 animate-on-scroll">
-              {legend.map((item) => (
+              {legend.map((item, i) => (
                 <div
                   key={item.state}
                   className="bg-neutral-900 border border-white/10 rounded-2xl p-6"
                 >
-                  <span className="inline-block px-2.5 py-1 rounded-full text-[11px] font-semibold uppercase tracking-wider border bg-white/5 border-white/10 text-neutral-300 mb-3">
+                  <span
+                    className={`inline-block px-2.5 py-1 rounded-full text-[11px] font-semibold uppercase tracking-wider border mb-3 ${STATE_TONES[i] ?? STATE_TONES[0]}`}
+                  >
                     {item.state}
                   </span>
                   <p className="text-sm text-neutral-400 leading-relaxed">
@@ -119,7 +147,7 @@ const Labs = () => {
                       </p>
                     </div>
                   </div>
-                  <span className="inline-flex items-center gap-2 px-3 py-1.5 rounded-full text-xs font-semibold uppercase tracking-wider border bg-emerald-500/10 border-emerald-500/30 text-emerald-400">
+                  <span className={`inline-flex items-center gap-2 px-3 py-1.5 rounded-full text-xs font-semibold uppercase tracking-wider border ${STATE_TONES[3]}`}>
                     <CircleDot className="w-3.5 h-3.5" />
                     {t("labs.inoraState")}
                   </span>
@@ -132,47 +160,61 @@ const Labs = () => {
                 <h4 className="text-xs font-bold uppercase tracking-widest text-neutral-500 mb-4">
                   {t("labs.inoraFactsTitle")}
                 </h4>
-                <ul className="space-y-3 mb-8">
-                  {inoraFacts.map((fact) => (
-                    <li
-                      key={fact}
-                      className="flex items-start gap-3 text-neutral-400 text-sm leading-relaxed"
-                    >
-                      <ScrollText className="w-4 h-4 text-orange-400 shrink-0 mt-0.5" />
-                      {fact}
-                    </li>
-                  ))}
+                <ul className="grid sm:grid-cols-2 gap-4 mb-8">
+                  {inoraGroups.map((group, i) => {
+                    const Icon = INORA_GROUP_ICONS[i] ?? ScrollText;
+                    return (
+                      <li
+                        key={group.title}
+                        className="rounded-2xl border border-white/10 bg-white/[0.02] p-5"
+                      >
+                        <p className="flex items-center gap-2 text-white font-semibold text-sm">
+                          <Icon className="w-4 h-4 text-orange-400 shrink-0" aria-hidden="true" />
+                          {group.title}
+                        </p>
+                        <p className="mt-2 text-neutral-400 text-sm leading-relaxed">
+                          {group.desc}
+                        </p>
+                      </li>
+                    );
+                  })}
                 </ul>
 
-                <div className="flex flex-wrap gap-x-8 gap-y-3 border-t border-white/10 pt-6 text-sm text-neutral-400">
+                <div className="flex flex-wrap gap-x-8 gap-y-3 border-t border-white/10 pt-6 text-sm text-neutral-400 mb-8">
                   <span className="inline-flex items-center gap-2">
-                    <Lock className="w-4 h-4 text-neutral-500" />
+                    <Lock className="w-4 h-4 text-neutral-500 shrink-0" />
                     {t("labs.inoraLicense")}
                   </span>
                   <span className="inline-flex items-center gap-2">
-                    <GitPullRequest className="w-4 h-4 text-neutral-500" />
+                    <GitPullRequest className="w-4 h-4 text-neutral-500 shrink-0" />
                     {t("labs.inoraRepo")}
                   </span>
                   <span className="inline-flex items-center gap-2">
-                    <Wrench className="w-4 h-4 text-neutral-500" />
+                    <FlaskRound className="w-4 h-4 text-neutral-500 shrink-0" />
+                    {t("labs.inoraTests")}
+                  </span>
+                  <span className="inline-flex items-center gap-2">
+                    <Wrench className="w-4 h-4 text-neutral-500 shrink-0" />
                     {t("labs.inoraUpdated")}
                   </span>
                 </div>
-              </div>
 
-              <div className="border-t border-orange-500/20 bg-orange-500/[0.04] px-8 md:px-12 py-6">
-                <h4 className="text-sm font-bold text-orange-400 uppercase tracking-wider mb-2">
-                  {t("labs.notTitle")}
-                </h4>
-                <p className="text-neutral-400 text-sm leading-relaxed">
-                  {t("labs.notBody")}
-                </p>
-                <Link
-                  to={L("/inora")}
-                  className="mt-4 inline-flex items-center gap-2 text-sm font-semibold text-orange-400 hover:text-orange-300 transition-colors"
-                >
-                  {t("labs.inoraCta")} <ArrowRight className="w-4 h-4" aria-hidden="true" />
-                </Link>
+                <div className="flex flex-wrap gap-4">
+                  <Link
+                    to={L("/inora")}
+                    className="inline-flex items-center justify-center gap-2 w-full sm:w-auto px-6 sm:px-8 py-4 sm:whitespace-nowrap bg-orange-500 hover:bg-orange-400 text-black font-bold rounded-xl transition-colors shadow-[0_0_20px_-5px_rgba(249,115,22,0.5)]"
+                  >
+                    {t("labs.inoraCta")}
+                    <ArrowRight className="w-4 h-4" aria-hidden="true" />
+                  </Link>
+                  <a
+                    href={DEMO_MAILTO(t("labs.inoraDemoSubject"))}
+                    className="inline-flex items-center justify-center gap-2 w-full sm:w-auto px-6 sm:px-8 py-4 sm:whitespace-nowrap border border-white/15 hover:border-orange-500/50 hover:bg-white/5 text-white font-semibold rounded-xl transition-colors"
+                  >
+                    <CalendarClock className="w-4 h-4 text-orange-400" aria-hidden="true" />
+                    {t("labs.inoraDemo")}
+                  </a>
+                </div>
               </div>
             </article>
 
@@ -194,7 +236,7 @@ const Labs = () => {
                         </p>
                       </div>
                     </div>
-                    <span className="inline-flex items-center gap-2 px-3 py-1.5 rounded-full text-xs font-semibold uppercase tracking-wider border bg-emerald-500/10 border-emerald-500/30 text-emerald-400">
+                    <span className={`inline-flex items-center gap-2 px-3 py-1.5 rounded-full text-xs font-semibold uppercase tracking-wider border ${STATE_TONES[2]}`}>
                       <CircleDot className="w-3.5 h-3.5" />
                       {t("labs.fwState")}
                     </span>
