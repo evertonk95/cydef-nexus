@@ -9,7 +9,7 @@ export const inoraEn = {
   h1a: "From signal",
   h1b: "to response.",
   sub: "Who saw it, who acted and who approved it. On record.",
-  lead: "Alerts, cases, analysis and response in one place, with an audit trail from end to end. Built for SOC teams and managed security providers.",
+  lead: "Alerts, cases, analysis and response in one place, with an audit trail from end to end. For information security teams of any size and industry, and for managed security service providers.",
   ctaDemo: "Book a demo",
   ctaShort: "Book a demo",
   ctaPlatform: "See the platform",
@@ -38,7 +38,7 @@ export const inoraEn = {
     ],
   },
   pain: {
-    title: "SOCs don't fail for lack of alerts. They fail at what comes next.",
+    title: "Security doesn't fail for lack of alerts. It fails at what comes next.",
     items: [
       { title: "Too much noise", desc: "The same alert arrives dozens of times and hides what matters." },
       { title: "Response without an owner", desc: "Someone blocked an IP, but nobody knows who asked for it or who approved it." },
@@ -47,13 +47,13 @@ export const inoraEn = {
   },
   features: {
     title: "Features that turn into real operations.",
-    lead: "Every screen was designed for the analyst on shift: fewer clicks, more context, nothing lost along the way.",
+    lead: "Every screen was designed for the people who respond to incidents: fewer clicks, more context, nothing lost along the way.",
     cases: { title: "Cases with a phase timeline", desc: "The whole incident, from the first alert to containment, with threaded comments and a post-incident review." },
     alerts: { title: "Alert queue", desc: "Wazuh alerts enriched, deduplicated and prioritized." },
     analysis: { title: "Automatic observable analysis", desc: "Reputation from VirusTotal, AbuseIPDB and MISP, respecting TLP and PAP." },
     search: { title: "Search everything with Ctrl+K", desc: "Cases, alerts, observables and articles from a single box." },
     dashboards: { title: "Dashboards and KPIs", desc: "Time to detect, triage and contain, by phase and by severity." },
-    changes: { title: "Change requests", desc: "Requests from security, SOC, network and infrastructure teams, with approval and schedule, including the ones that start from an incident." },
+    changes: { title: "Change requests", desc: "Requests from security, network and infrastructure teams, with approval and schedule, including the ones that start from an incident." },
     kb: { title: "Knowledge base", desc: "Procedures, playbooks and lessons learned right next to the case." },
   },
   approval: {
@@ -111,7 +111,7 @@ export const inoraEn = {
     ],
   },
   deploy: {
-    title: "Deployment with people who live SOC.",
+    title: "Deployment with people who live incident response.",
     body: "Installation, integration with your Wazuh and support are defined when you sign up, according to the size and needs of your operation.",
     cta: "Meet CyDef consulting",
     alt: "Security analyst in a dimly lit operations center",
@@ -170,7 +170,7 @@ export const inoraEn = {
     ],
   },
   final: {
-    title: "See your SOC from signal to response.",
+    title: "See your incidents from signal to response.",
     body: "Tell us about your operation and we will schedule a demo with your scenario.",
     cta: "Book a demo",
   },

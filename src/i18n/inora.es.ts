@@ -9,7 +9,7 @@ export const inoraEs: InoraDict = {
   h1a: "De la señal",
   h1b: "a la respuesta.",
   sub: "Quién lo vio, quién actuó y quién lo autorizó. Comprobado.",
-  lead: "Alertas, casos, análisis y respuesta en un solo lugar, con trazabilidad de auditoría de principio a fin. Hecho para SOC y proveedores de servicios gestionados de seguridad.",
+  lead: "Alertas, casos, análisis y respuesta en un solo lugar, con trazabilidad de auditoría de principio a fin. Para equipos de seguridad de la información de cualquier tamaño y sector, y para proveedores de servicios gestionados de seguridad.",
   ctaDemo: "Agendar una demostración",
   ctaShort: "Demostración",
   ctaPlatform: "Ver la plataforma",
@@ -38,7 +38,7 @@ export const inoraEs: InoraDict = {
     ],
   },
   pain: {
-    title: "El SOC no falla por falta de alertas. Falla en lo que viene después.",
+    title: "La seguridad no falla por falta de alertas. Falla en lo que viene después.",
     items: [
       { title: "Demasiado ruido", desc: "La misma alerta llega decenas de veces y oculta lo que importa." },
       { title: "Respuesta sin dueño", desc: "Alguien bloqueó una IP, pero nadie sabe quién lo pidió ni quién lo autorizó." },
@@ -47,13 +47,13 @@ export const inoraEs: InoraDict = {
   },
   features: {
     title: "Funciones que se convierten en operación real.",
-    lead: "Cada pantalla fue pensada para el analista de turno: menos clics, más contexto y nada perdido en el camino.",
+    lead: "Cada pantalla fue pensada para quien responde a incidentes: menos clics, más contexto y nada perdido en el camino.",
     cases: { title: "Casos con línea de tiempo por fase", desc: "Todo el incidente, de la primera alerta a la contención, con comentarios en hilo y revisión post incidente." },
     alerts: { title: "Cola de alertas", desc: "Alertas de Wazuh enriquecidas, deduplicadas y priorizadas." },
     analysis: { title: "Análisis automático de observables", desc: "Reputación en VirusTotal, AbuseIPDB y MISP, respetando TLP y PAP." },
     search: { title: "Búsqueda en todo con Ctrl+K", desc: "Casos, alertas, observables y artículos desde una sola caja." },
     dashboards: { title: "Paneles y KPI", desc: "Tiempo hasta detección, triaje y contención, por fase y por severidad." },
-    changes: { title: "Solicitudes de cambio", desc: "Pedidos de los equipos de seguridad, SOC, redes e infraestructura, con aprobación y agenda, incluso los que nacen de un incidente." },
+    changes: { title: "Solicitudes de cambio", desc: "Pedidos de los equipos de seguridad, redes e infraestructura, con aprobación y agenda, incluso los que nacen de un incidente." },
     kb: { title: "Base de conocimiento", desc: "Procedimientos, playbooks y lecciones aprendidas junto al caso." },
   },
   approval: {
@@ -111,7 +111,7 @@ export const inoraEs: InoraDict = {
     ],
   },
   deploy: {
-    title: "Implementación con quien vive el SOC.",
+    title: "Implementación con quien vive la respuesta a incidentes.",
     body: "La instalación, la integración con su Wazuh y el soporte se definen en la contratación, según el tamaño y las necesidades de su operación.",
     cta: "Conocer la consultoría CyDef",
     alt: "Analista de seguridad en un centro de operaciones con poca luz",
@@ -170,7 +170,7 @@ export const inoraEs: InoraDict = {
     ],
   },
   final: {
-    title: "Vea su SOC de la señal a la respuesta.",
+    title: "Vea sus incidentes de la señal a la respuesta.",
     body: "Cuéntenos cómo es su operación y agendamos una demostración con su escenario.",
     cta: "Agendar una demostración",
   },
