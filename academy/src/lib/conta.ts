@@ -21,6 +21,9 @@ export interface MeusAvisos {
   aula_nova_desde: string | null;
 }
 
+/** Chave local do "Agora não" do convite de aula nova no painel, por conta. */
+export const chaveConviteDispensado = (usuario: string) => `academy:convite-aula-nova:dispensado:${usuario}`;
+
 const MENSAGENS: Record<string, string> = {
   nome_invalido: "O nome precisa ter entre 2 e 80 caracteres.",
   sem_cadastro: "Este login não tem cadastro de aluno.",
