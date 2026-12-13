@@ -6,7 +6,7 @@
  */
 import { render, screen, within } from "@testing-library/react";
 import userEvent from "@testing-library/user-event";
-import { MemoryRouter } from "react-router-dom";
+import { MemoryRouter } from "react-router";
 import { afterAll, beforeAll, describe, expect, it } from "vitest";
 import i18n, { ensureLang } from "@/i18n";
 import { Navigation } from "@/components/Navigation";

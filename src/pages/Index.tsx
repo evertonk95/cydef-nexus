@@ -3,7 +3,7 @@ import { Footer } from "@/components/Footer";
 import { Pledge } from "@/components/Pledge";
 import { useScrollReveal } from "@/hooks/useScrollReveal";
 import { ArrowRight, Shield, Newspaper, GraduationCap, FlaskConical, Microscope, Briefcase } from "lucide-react";
-import { Link } from "react-router-dom";
+import { Link } from "react-router";
 import { useTranslation } from "react-i18next";
 import { LANGS } from "@/i18n";
 import { L, currentLang } from "@/lib/lang";

@@ -1,4 +1,4 @@
-import { BrowserRouter, Routes, Route, Navigate, useLocation, useParams, Outlet } from "react-router-dom";
+import { BrowserRouter, Routes, Route, Navigate, useLocation, useParams, Outlet } from "react-router";
 import { lazy, Suspense, useEffect, useLayoutEffect, useState } from "react";
 import i18n, { DEFAULT_LANG, ensureLang, htmlTitles, isLang, type Lang } from "./i18n";
 import Index from "./pages/Index";

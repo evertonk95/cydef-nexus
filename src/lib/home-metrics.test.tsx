@@ -3,7 +3,7 @@
  * Se alguem trocar um valor por constante literal, este teste quebra.
  */
 import { render } from "@testing-library/react";
-import { MemoryRouter } from "react-router-dom";
+import { MemoryRouter } from "react-router";
 import { describe, expect, it } from "vitest";
 import Index from "@/pages/Index";
 import i18n, { type Lang } from "@/i18n";

@@ -2,7 +2,7 @@ import { Navigation } from "@/components/Navigation";
 import { Footer } from "@/components/Footer";
 import { Pledge } from "@/components/Pledge";
 import { useScrollReveal } from "@/hooks/useScrollReveal";
-import { Link } from "react-router-dom";
+import { Link } from "react-router";
 import { useTranslation } from "react-i18next";
 import { L } from "@/lib/lang";
 import { Shield, Target, Globe, ArrowRight, Compass, HandHeart, Scale, Users, BookOpen, Lightbulb, Flag } from "lucide-react";
