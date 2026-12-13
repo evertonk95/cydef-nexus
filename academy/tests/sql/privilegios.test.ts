@@ -220,6 +220,18 @@ const ESPERADO: Record<string, { anon: boolean; autenticado: boolean; servico: b
   metricas_funil: { anon: false, autenticado: false, servico: true },
   reenviar_token: { anon: false, autenticado: false, servico: true },
   registrar_contato: { anon: false, autenticado: false, servico: true },
+  // 0040: documentação do Inora (fase 29).
+  academy__inora_docs_direito: { anon: false, autenticado: false, servico: true },
+  academy__inora_docs_exigir: { anon: false, autenticado: false, servico: true },
+  academy_inora_docs_estado: { anon: false, autenticado: true, servico: true },
+  academy_inora_docs_aceitar_termo: { anon: false, autenticado: true, servico: true },
+  academy_inora_docs_indice: { anon: false, autenticado: true, servico: true },
+  academy_inora_docs_secao: { anon: false, autenticado: true, servico: true },
+  academy_adm_inora_docs: { anon: false, autenticado: true, servico: true },
+  academy_adm_inora_docs_empresa: { anon: false, autenticado: true, servico: true },
+  academy_adm_inora_docs_liberar: { anon: false, autenticado: true, servico: true },
+  academy_adm_inora_docs_desbloquear: { anon: false, autenticado: true, servico: true },
+  academy_adm_inora_docs_publicar: { anon: false, autenticado: true, servico: true },
 };
 
 interface Linha {

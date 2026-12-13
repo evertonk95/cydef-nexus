@@ -24,3 +24,8 @@
 /entrar/retorno/
   Referrer-Policy: no-referrer
   Cache-Control: no-store
+
+# Documentação do CyDef Inora (fase 29): nada da tela fica em cache. O texto
+# vem do banco por seção, para sessão autenticada com direito.
+/inora/*
+  Cache-Control: no-store

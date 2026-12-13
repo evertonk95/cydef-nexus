@@ -9,6 +9,7 @@ import { CartaoSequencia } from "@/components/painel/CartaoSequencia";
 import { MatrizFormacao } from "@/components/painel/MatrizFormacao";
 import { CartaoMissao } from "@/components/painel/CartaoMissao";
 import { CartaoAvisoAulaNova } from "@/components/painel/CartaoAvisoAulaNova";
+import { CartaoDocsInora } from "@/components/painel/CartaoDocsInora";
 import { SemCadastro, FalhaCarregamento } from "./Estados";
 
 /** Onde o aluno está, em uma frase. Sem aula em andamento, nenhuma frase. */
@@ -64,6 +65,7 @@ export default function Painel() {
           <div className="flex flex-wrap items-start gap-6">
             <div className="flex min-w-0 flex-[999_1_560px] flex-col gap-6">
               <CartaoContinuar painel={pronto} />
+              <CartaoDocsInora />
               {pronto.missao && <CartaoMissao missao={pronto.missao} />}
               {pronto.cursos.length > 0 && <CartaoAvisoAulaNova />}
             </div>

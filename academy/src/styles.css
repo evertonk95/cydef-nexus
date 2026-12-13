@@ -84,3 +84,17 @@
     scroll-behavior: auto !important;
   }
 }
+
+/* Documentação do Inora (fase 29): o conteúdo não sai da plataforma. Ao
+   imprimir (ou salvar em PDF pelo navegador), a página sai só com o aviso. */
+@media print {
+  body.docs-protegido #root { display: none !important; }
+  body.docs-protegido::before {
+    content: "A documentação do CyDef Inora não pode ser impressa nem salva. Acesse pela CyDef Academy.";
+    display: block;
+    padding: 48px;
+    font: 16px/1.5 sans-serif;
+    color: #000;
+    background: #fff;
+  }
+}
