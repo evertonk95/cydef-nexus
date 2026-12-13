@@ -74,7 +74,7 @@ const Labs = () => {
                 {t("labs.howLead")}
               </p>
             </div>
-            <div className="grid md:grid-cols-3 gap-6 animate-on-scroll">
+            <div className="grid sm:grid-cols-2 lg:grid-cols-4 gap-6 animate-on-scroll">
               {legend.map((item) => (
                 <div
                   key={item.state}
@@ -119,7 +119,7 @@ const Labs = () => {
                       </p>
                     </div>
                   </div>
-                  <span className="inline-flex items-center gap-2 px-3 py-1.5 rounded-full text-xs font-semibold uppercase tracking-wider border bg-amber-500/10 border-amber-500/30 text-amber-400">
+                  <span className="inline-flex items-center gap-2 px-3 py-1.5 rounded-full text-xs font-semibold uppercase tracking-wider border bg-emerald-500/10 border-emerald-500/30 text-emerald-400">
                     <CircleDot className="w-3.5 h-3.5" />
                     {t("labs.inoraState")}
                   </span>
@@ -160,8 +160,8 @@ const Labs = () => {
                 </div>
               </div>
 
-              <div className="border-t border-amber-500/20 bg-amber-500/[0.04] px-8 md:px-12 py-6">
-                <h4 className="text-sm font-bold text-amber-400 uppercase tracking-wider mb-2">
+              <div className="border-t border-orange-500/20 bg-orange-500/[0.04] px-8 md:px-12 py-6">
+                <h4 className="text-sm font-bold text-orange-400 uppercase tracking-wider mb-2">
                   {t("labs.notTitle")}
                 </h4>
                 <p className="text-neutral-400 text-sm leading-relaxed">

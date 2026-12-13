@@ -186,7 +186,7 @@ export const LabsSection = ({ visible }: { visible: boolean }) => {
               </h3>
               <p className="text-orange-400/90 text-sm font-medium mt-1">{t("labs.inoraRole")}</p>
             </div>
-            <span className="inline-flex items-center px-3 py-1.5 rounded-full text-xs font-semibold uppercase tracking-wider border bg-amber-500/10 border-amber-500/30 text-amber-400">
+            <span className="inline-flex items-center px-3 py-1.5 rounded-full text-xs font-semibold uppercase tracking-wider border bg-emerald-500/10 border-emerald-500/30 text-emerald-400">
               {t("labs.inoraState")}
             </span>
           </div>

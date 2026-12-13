@@ -5,7 +5,7 @@
 // illustrative product screens (the page says so under the hero).
 export const inoraEn = {
   ogTitle: "CyDef Inora | From signal to response",
-  badge: "CyDef Inora · Early access",
+  badge: "CyDef Inora · Version 1.0",
   h1a: "From signal",
   h1b: "to response.",
   sub: "Who saw it, who acted and who approved it. On record.",

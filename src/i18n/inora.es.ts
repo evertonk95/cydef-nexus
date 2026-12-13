@@ -5,7 +5,7 @@ import type { InoraDict } from "./inora.types";
 // demostración de las pantallas ilustrativas (la página lo indica bajo el hero).
 export const inoraEs: InoraDict = {
   ogTitle: "CyDef Inora | De la señal a la respuesta",
-  badge: "CyDef Inora · Acceso anticipado",
+  badge: "CyDef Inora · Versión 1.0",
   h1a: "De la señal",
   h1b: "a la respuesta.",
   sub: "Quién lo vio, quién actuó y quién lo autorizó. Comprobado.",
