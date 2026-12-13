@@ -1,6 +1,6 @@
 import { describe, expect, it, vi, beforeEach, beforeAll } from "vitest";
 import { render, screen } from "@testing-library/react";
-import { MemoryRouter, Route, Routes } from "react-router-dom";
+import { MemoryRouter, Route, Routes } from "react-router";
 import i18n, { ensureLang } from "@/i18n";
 import AcademyPrivacy from "../AcademyPrivacy";
 import { versaoVigente } from "@/lib/academy/consent";

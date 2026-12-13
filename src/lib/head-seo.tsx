@@ -1,5 +1,5 @@
 import { useEffect } from "react";
-import { useLocation } from "react-router-dom";
+import { useLocation } from "react-router";
 import { useTranslation } from "react-i18next";
 import { DEFAULT_LANG, htmlTitles, isLang, type Lang } from "@/i18n";
 import { localizePath, withTrailingSlash, withoutTrailingSlash } from "@/lib/routes";

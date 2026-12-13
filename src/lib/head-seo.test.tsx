@@ -1,5 +1,5 @@
 import { render } from "@testing-library/react";
-import { MemoryRouter } from "react-router-dom";
+import { MemoryRouter } from "react-router";
 import { beforeAll, describe, expect, it } from "vitest";
 import i18n, { ensureLang, htmlTitles, type Lang } from "@/i18n";
 import { HeadSeo } from "@/lib/head-seo";

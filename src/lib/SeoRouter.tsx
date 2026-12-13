@@ -1,4 +1,4 @@
-import { Navigate, useParams } from "react-router-dom";
+import { Navigate, useParams } from "react-router";
 import { DEFAULT_LANG, isLang, type Lang } from "@/i18n";
 import {
   areaSlugFor,

@@ -13,7 +13,7 @@ import { CursoCard } from "@/components/academy/CursoCard";
 import { COURSES } from "@/pages/AcademyLanding/data";
 import { COURSES_EN } from "@/pages/AcademyLanding/data.en";
 import { COURSES_ES } from "@/pages/AcademyLanding/data.es";
-import { Link } from "react-router-dom";
+import { Link } from "react-router";
 import { useTranslation } from "react-i18next";
 import { L, currentLang } from "@/lib/lang";
 import { LANDING_PATH, isCaptureEnabled } from "@/lib/config";

@@ -2,7 +2,7 @@ import type { ReactNode } from "react";
 import { Navigation } from "@/components/Navigation";
 import { Footer } from "@/components/Footer";
 import { useScrollReveal } from "@/hooks/useScrollReveal";
-import { Link, Navigate, useParams } from "react-router-dom";
+import { Link, Navigate, useParams } from "react-router";
 import { useTranslation } from "react-i18next";
 import { L, currentLang } from "@/lib/lang";
 import { legacyCoursePaths } from "@/lib/routes";

@@ -1,7 +1,7 @@
 import { describe, expect, it, vi, beforeAll, beforeEach } from "vitest";
 import { render, screen, waitFor, within } from "@testing-library/react";
 import userEvent from "@testing-library/user-event";
-import { MemoryRouter } from "react-router-dom";
+import { MemoryRouter } from "react-router";
 import i18n, { ensureLang } from "@/i18n";
 import { TriagemBot } from "../TriagemBot";
 import { expectNoViolations } from "@/test/axe";

@@ -1,5 +1,5 @@
 import { render, screen } from "@testing-library/react";
-import { MemoryRouter } from "react-router-dom";
+import { MemoryRouter } from "react-router";
 import { beforeAll, describe, expect, it, vi } from "vitest";
 import i18n, { ensureLang } from "@/i18n";
 import AcademyThankYou from "@/pages/AcademyThankYou";

@@ -8,7 +8,7 @@
 import { render } from "@testing-library/react";
 import { axe } from "vitest-axe";
 import "vitest-axe/extend-expect";
-import { MemoryRouter, Routes, Route } from "react-router-dom";
+import { MemoryRouter, Routes, Route } from "react-router";
 import { describe, expect, it } from "vitest";
 import Index from "@/pages/Index";
 import About from "@/pages/About";
