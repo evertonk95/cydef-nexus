@@ -38,6 +38,8 @@ jobs:
         run: npm ci
       - name: Lint
         run: npm run lint
+      - name: Código e dependências órfãos (knip)
+        run: npm run knip
       - name: Typecheck
         run: npm run typecheck
       - name: Testes (unit/integração/component + axe-core)
