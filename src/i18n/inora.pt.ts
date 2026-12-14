@@ -5,11 +5,11 @@ import type { InoraDict } from "./inora.types";
 // demonstração das telas ilustrativas (a página avisa abaixo do hero).
 export const inoraPt: InoraDict = {
   ogTitle: "CyDef Inora | Do sinal à resposta",
-  badge: "CyDef Inora · Acesso antecipado",
+  badge: "CyDef Inora · Versão 1.0",
   h1a: "Do sinal",
   h1b: "à resposta.",
   sub: "Quem viu, quem agiu e quem autorizou. Provado.",
-  lead: "Alertas, casos, análise e resposta num só lugar, com trilha de auditoria de ponta a ponta. Feito para SOCs e provedores de serviços gerenciados de segurança.",
+  lead: "Alertas, casos, análise e resposta num só lugar, com trilha de auditoria de ponta a ponta. Para times de segurança da informação de qualquer porte e setor, e para provedores de serviços gerenciados de segurança.",
   ctaDemo: "Agendar demonstração",
   ctaShort: "Demonstração",
   ctaPlatform: "Ver a plataforma",
@@ -38,7 +38,7 @@ export const inoraPt: InoraDict = {
     ],
   },
   pain: {
-    title: "O SOC não falha por falta de alerta. Falha no que vem depois.",
+    title: "A segurança não falha por falta de alerta. Falha no que vem depois.",
     items: [
       { title: "Ruído demais", desc: "O mesmo alerta chega dezenas de vezes e esconde o que importa." },
       { title: "Resposta sem dono", desc: "Alguém bloqueou um IP, mas ninguém sabe quem pediu nem quem autorizou." },
@@ -47,13 +47,13 @@ export const inoraPt: InoraDict = {
   },
   features: {
     title: "Recursos que viram operação de verdade.",
-    lead: "Cada tela foi pensada para o analista de plantão: menos cliques, mais contexto e nada perdido no caminho.",
+    lead: "Cada tela foi pensada para quem responde a incidentes: menos cliques, mais contexto e nada perdido no caminho.",
     cases: { title: "Casos com linha do tempo por fase", desc: "O incidente inteiro, do primeiro alerta à contenção, com comentários em fio e revisão pós-incidente." },
     alerts: { title: "Fila de alertas", desc: "Alertas do Wazuh enriquecidos, deduplicados e priorizados." },
     analysis: { title: "Análise automática de observáveis", desc: "Reputação no VirusTotal, AbuseIPDB e MISP, respeitando TLP e PAP." },
     search: { title: "Busca em tudo com Ctrl+K", desc: "Casos, alertas, observáveis e artigos numa caixa só." },
     dashboards: { title: "Dashboards e KPIs", desc: "Tempo até detecção, triagem e contenção, por fase e por severidade." },
-    changes: { title: "Mudanças (RDM)", desc: "Requisições dos times de segurança, SOC, redes e infraestrutura, com aprovação e agenda, inclusive as que nascem de um incidente." },
+    changes: { title: "Mudanças (RDM)", desc: "Requisições dos times de segurança, redes e infraestrutura, com aprovação e agenda, inclusive as que nascem de um incidente." },
     kb: { title: "Base de conhecimento", desc: "Procedimentos, playbooks e lições aprendidas ao lado do caso." },
   },
   approval: {
@@ -111,7 +111,7 @@ export const inoraPt: InoraDict = {
     ],
   },
   deploy: {
-    title: "Implantação com quem vive SOC.",
+    title: "Implantação com quem vive resposta a incidentes.",
     body: "Instalação, integração com o seu Wazuh e suporte são definidos na contratação, de acordo com o tamanho e a necessidade da sua operação.",
     cta: "Conhecer a consultoria CyDef",
     alt: "Analista de segurança num centro de operações com pouca luz",
@@ -170,7 +170,7 @@ export const inoraPt: InoraDict = {
     ],
   },
   final: {
-    title: "Veja o seu SOC do sinal à resposta.",
+    title: "Veja os seus incidentes do sinal à resposta.",
     body: "Conte como é a sua operação e marcamos uma demonstração com o seu cenário.",
     cta: "Agendar demonstração",
   },
