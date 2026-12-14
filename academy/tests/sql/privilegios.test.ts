@@ -232,6 +232,14 @@ const ESPERADO: Record<string, { anon: boolean; autenticado: boolean; servico: b
   academy_adm_inora_docs_liberar: { anon: false, autenticado: true, servico: true },
   academy_adm_inora_docs_desbloquear: { anon: false, autenticado: true, servico: true },
   academy_adm_inora_docs_publicar: { anon: false, autenticado: true, servico: true },
+  academy__inora_docs_cita: { anon: false, autenticado: false, servico: true },
+  academy__inora_docs_imagem_json: { anon: false, autenticado: false, servico: true },
+  academy_inora_docs_imagem: { anon: false, autenticado: true, servico: true },
+  academy_adm_inora_docs_previa: { anon: false, autenticado: true, servico: true },
+  academy_adm_inora_docs_imagem: { anon: false, autenticado: true, servico: true },
+  academy_adm_inora_docs_imagens: { anon: false, autenticado: true, servico: true },
+  academy_adm_inora_docs_imagem_salvar: { anon: false, autenticado: true, servico: true },
+  academy_adm_inora_docs_imagem_remover: { anon: false, autenticado: true, servico: true },
 };
 
 interface Linha {

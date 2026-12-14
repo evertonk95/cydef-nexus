@@ -161,6 +161,7 @@ describe("documentação do Inora no admin", () => {
             academy_adm_inora_docs_liberar: registra("liberar"),
             academy_adm_inora_docs_publicar: registra("publicar"),
             academy_adm_inora_docs_desbloquear: registra("desbloquear"),
+            academy_adm_inora_docs_imagens: [],
           } as never,
         }),
       },

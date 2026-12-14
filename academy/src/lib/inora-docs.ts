@@ -64,6 +64,28 @@ export function estaBloqueada(r: RespostaSecao): r is { bloqueado_ate: string } 
   return "bloqueado_ate" in r && !("corpo" in r);
 }
 
+/** Imagem de uma seção (0041): bytes em base64, desenhados num canvas. */
+export interface ImagemDoc {
+  nome: string;
+  mime: string;
+  largura: number;
+  altura: number;
+  legenda: string;
+  dados: string;
+}
+
+/** Prévia do admin (0041): qualquer versão, publicada ou não. */
+export interface PreviaDocs {
+  versao: string;
+  titulo: string;
+  publicada: boolean;
+  secoes: ItemIndice[];
+  secao: SecaoDocs | null;
+}
+
+/** De onde vem a imagem: a seção publicada que a cita ou a prévia do admin. */
+export type FonteImagem = { slug: string } | { previa: string };
+
 // Nada da documentação fica em cache depois que a tela sai (gcTime 0).
 const SEM_CACHE = { gcTime: 0, staleTime: 0, refetchOnWindowFocus: false, retry: false } as const;
 
@@ -97,6 +119,38 @@ export function useSecaoDocs(slug: string | undefined, ativo: boolean) {
   });
 }
 
+export function usePreviaDocs(versao: string | null, slug: string | undefined) {
+  const { sb, sessao } = usePortal();
+  return useQuery({
+    queryKey: ["inora-docs", "previa", sessao?.user.id, versao, slug ?? ""],
+    enabled: !!sessao && !!versao,
+    queryFn: () => chamar<PreviaDocs>(sb, "academy_adm_inora_docs_previa", { p_versao: versao, p_slug: slug ?? null }),
+    ...SEM_CACHE,
+  });
+}
+
+export function useImagemDoc(fonte: FonteImagem, nome: string) {
+  const { sb, sessao } = usePortal();
+  const chave = "slug" in fonte ? `s:${fonte.slug}` : `p:${fonte.previa}`;
+  return useQuery({
+    queryKey: ["inora-docs", "imagem", sessao?.user.id, chave, nome],
+    enabled: !!sessao,
+    queryFn: () =>
+      "slug" in fonte
+        ? chamar<ImagemDoc>(sb, "academy_inora_docs_imagem", { p_slug: fonte.slug, p_nome: nome })
+        : chamar<ImagemDoc>(sb, "academy_adm_inora_docs_imagem", { p_versao: fonte.previa, p_nome: nome }),
+    ...SEM_CACHE,
+  });
+}
+
+/** base64 (sem quebras) para bytes. */
+export function bytesDeBase64(b64: string): Uint8Array {
+  const bin = atob(b64.replace(/\s+/g, ""));
+  const out = new Uint8Array(bin.length);
+  for (let i = 0; i < bin.length; i += 1) out[i] = bin.charCodeAt(i);
+  return out;
+}
+
 // Markdown da documentação -------------------------------------------------------
 
 /** Trecho de uma linha: texto, negrito ou código. */
@@ -108,7 +162,11 @@ export type BlocoDoc =
   | { tipo: "lista"; ordenada: boolean; itens: Trecho[][] }
   | { tipo: "tabela"; cabecalho: Trecho[][]; linhas: Trecho[][][] }
   | { tipo: "codigo"; valor: string }
-  | { tipo: "aviso"; trechos: Trecho[] };
+  | { tipo: "aviso"; trechos: Trecho[] }
+  | { tipo: "imagem"; nome: string; legenda: string };
+
+/** Imagem numa linha própria: ![Legenda](img:nome-da-imagem). */
+const IMAGEM = /^!\[([^\]]*)\]\(img:([a-z0-9]+(?:-[a-z0-9]+)*)\)$/;
 
 /** **negrito** e `código` dentro de uma linha. Não interpreta HTML nem links. */
 export function trechosDe(linha: string): Trecho[] {
@@ -131,7 +189,8 @@ const celulas = (linha: string) =>
 
 /**
  * Markdown restrito da documentação: títulos (##, ###, ####), parágrafos,
- * listas (- e 1.), tabelas com |, blocos de código (```) e aviso (> ).
+ * listas (- e 1.), tabelas com |, blocos de código (```), aviso (> ) e
+ * imagem da própria documentação (![legenda](img:nome), numa linha só).
  * Tudo vira elemento React com texto: nada de HTML vindo do banco.
  */
 export function blocosMarkdown(md: string): BlocoDoc[] {
@@ -151,6 +210,12 @@ export function blocosMarkdown(md: string): BlocoDoc[] {
       while (i < linhas.length && !linhas[i]!.trim().startsWith("```")) corpo.push(linhas[i++]!);
       i += 1;
       blocos.push({ tipo: "codigo", valor: corpo.join("\n") });
+      continue;
+    }
+    const imagem = IMAGEM.exec(t);
+    if (imagem) {
+      blocos.push({ tipo: "imagem", nome: imagem[2]!, legenda: imagem[1]!.trim() });
+      i += 1;
       continue;
     }
     const titulo = /^(#{2,4})\s+(.+)$/.exec(t);
@@ -186,7 +251,7 @@ export function blocosMarkdown(md: string): BlocoDoc[] {
     const paragrafo: string[] = [];
     while (i < linhas.length) {
       const l = linhas[i]!.trim();
-      if (!l || /^(#{2,4}\s|```|\||>|[-*]\s|\d+\.\s)/.test(l)) break;
+      if (!l || /^(#{2,4}\s|```|\||>|[-*]\s|\d+\.\s)/.test(l) || IMAGEM.test(l)) break;
       paragrafo.push(l);
       i += 1;
     }
@@ -209,6 +274,38 @@ export interface PainelDocsAdm {
   liberacoes: { email: string; fim: string; motivo: string }[];
   bloqueios: { user_id: string; email: string; ate: string }[];
   acessos: { em: string; email: string; versao: string; slug: string }[];
+}
+
+export interface ImagemAdm {
+  nome: string;
+  mime: string;
+  largura: number;
+  altura: number;
+  tamanho: number;
+  legenda: string;
+  atualizado_em: string;
+  secoes: string[];
+}
+
+/** Nome da imagem a partir do arquivo: minúsculas, números e hífen. */
+export function nomeDeArquivo(arquivo: string): string {
+  return arquivo
+    .replace(/\.[a-z0-9]+$/i, "")
+    .normalize("NFD")
+    .replace(/[\u0300-\u036f]/g, "")
+    .toLowerCase()
+    .replace(/[^a-z0-9]+/g, "-")
+    .replace(/^-+|-+$/g, "")
+    .slice(0, 80);
+}
+
+export function useImagensAdm(versao: string | null) {
+  const { sb } = usePortal();
+  return useQuery({
+    queryKey: ["inora-docs", "adm", "imagens", versao],
+    enabled: !!versao,
+    queryFn: () => chamar<ImagemAdm[]>(sb, "academy_adm_inora_docs_imagens", { p_versao: versao }),
+  });
 }
 
 export function usePainelDocsAdm() {

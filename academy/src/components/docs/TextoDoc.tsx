@@ -1,4 +1,4 @@
-import { Fragment } from "react";
+import { Fragment, type ReactNode } from "react";
 import { blocosMarkdown, type Trecho } from "@/lib/inora-docs";
 
 function Trechos({ trechos }: { trechos: Trecho[] }) {
@@ -17,8 +17,12 @@ function Trechos({ trechos }: { trechos: Trecho[] }) {
   );
 }
 
-/** Corpo de uma seção da documentação. Só texto: nada de HTML vindo do banco. */
-export function TextoDoc({ corpo }: { corpo: string }) {
+/**
+ * Corpo de uma seção da documentação. Só texto: nada de HTML vindo do banco.
+ * Imagens (![legenda](img:nome)) são desenhadas por quem chama, que sabe de
+ * onde buscar os bytes; sem essa função, aparece só a legenda.
+ */
+export function TextoDoc({ corpo, imagem }: { corpo: string; imagem?: (nome: string, legenda: string) => ReactNode }) {
   return (
     <div className="flex max-w-[78ch] flex-col gap-5 leading-relaxed text-[#d4d4d4]">
       {blocosMarkdown(corpo).map((b, i) => {
@@ -32,6 +36,12 @@ export function TextoDoc({ corpo }: { corpo: string }) {
               </Tag>
             );
           }
+          case "imagem":
+            return imagem ? (
+              <Fragment key={i}>{imagem(b.nome, b.legenda)}</Fragment>
+            ) : (
+              <p key={i} className="m-0 text-sm text-muted">{b.legenda || "Imagem da documentação"}</p>
+            );
           case "paragrafo":
             return <p key={i} className="m-0"><Trechos trechos={b.trechos} /></p>;
           case "aviso":
